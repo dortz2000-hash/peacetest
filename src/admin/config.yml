@@ -175,6 +175,28 @@ collections:
               - { name: text, label: Text, widget: text }
               - { name: label, label: Button text, widget: string }
 
+  - name: footer
+    label: Footer
+    icon: bottom_navigation
+    files:
+      - name: footer
+        label: Footer
+        file: src/_data/footer.json
+        fields:
+          - name: columns
+            label: Footer columns
+            widget: list
+            hint: "The three link columns at the bottom of every page."
+            fields:
+              - { name: heading, label: Column heading, widget: string }
+              - name: links
+                label: Links
+                widget: list
+                fields:
+                  - { name: label, label: Link text, widget: string }
+                  - { name: url, label: Link URL, widget: string, hint: "Use /#events for the events section; other internal links start with /." }
+          - { name: location, label: Location line, widget: string, hint: "Shown as: The Peace Orchard · [location]" }
+
   - name: settings
     label: Site settings
     icon: settings

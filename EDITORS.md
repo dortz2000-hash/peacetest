@@ -53,6 +53,10 @@ Every saved change is stored in GitHub, so there is a record of who changed what
 
 The public email address, postal address, charity number, social-media links and contact-form settings. Change these only when the underlying detail changes.
 
+### Footer
+
+The three link columns at the bottom of every page, plus the location line. Each column has a heading and a list of links. Use `/#events` for the events section; other internal links start with `/`.
+
 ## Adding photographs
 
 1. Click the image field, then **Choose an image** (or the upload button).

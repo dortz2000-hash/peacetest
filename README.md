@@ -26,6 +26,7 @@ These are **test** accounts. Before going live, change `repo` in `src/admin/conf
 | `src/about.njk` | About page template |
 | `src/_data/home.json` | All home-page text, events, gallery, festival and activity pop-ups |
 | `src/_data/about.json` | All about-page text, trustees and timeline |
+| `src/_data/footer.json` | Footer link columns and location line |
 | `src/_data/site.json` | Shared contact details, address, social links and form settings |
 | `src/admin/` | Sveltia CMS app and `config.yml` |
 | `src/assets/css/` | The original page CSS, extracted from the static snapshot |
@@ -59,6 +60,7 @@ Open `/admin/` on the deployed site and sign in with GitHub.
 
 - **Home page** — hero, statistics, seasonal quotes, events, gallery, festival pop-up, activity pop-ups and the newsletter box.
 - **About page** — heading, trustee cards, timeline entries and the closing call to action.
+- **Footer** — the three link columns, their headings and the location line.
 - **Site settings** — email, address, social links, charity details and form settings.
 
 Changes are committed straight to the `main` branch. Netlify then rebuilds and publishes automatically. There is no separate “save draft” step in this demo; a GitHub account with write access is required.

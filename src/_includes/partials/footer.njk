@@ -1,34 +1,18 @@
 <footer class="site-footer">
   <nav aria-label="Footer navigation" class="footer-sitemap">
+    {% for column in footer.columns %}
     <div class="footer-col">
-      <span class="footer-col-heading">What's On</span>
+      <span class="footer-col-heading">{{ column.heading }}</span>
       <ul>
-        <li><a href="{{ eventsHref }}">Events &amp; Workshops</a></li>
+        {% for link in column.links %}
+        <li><a href="{{ link.url if link.url != '/#events' else eventsHref }}">{{ link.label }}</a></li>
+        {% endfor %}
       </ul>
     </div>
-    <div class="footer-col">
-      <span class="footer-col-heading">Get Involved</span>
-      <ul>
-        <li><a href="/thrive">Thrive</a></li>
-        <li><a href="/orchard-champions">Orchard Champions</a></li>
-        <li><a href="/orchard-ambassadors">Orchard Ambassadors</a></li>
-        <li><a href="/corporate-orchard-partners">Corporate Orchard Partners</a></li>
-      </ul>
-    </div>
-    <div class="footer-col">
-      <span class="footer-col-heading">About</span>
-      <ul>
-        <li><a href="/about">About Us</a></li>
-        <li><a href="/press-release">News</a></li>
-        <li><a href="/resources">Learning Resources</a></li>
-        <li><a href="/contact">Contact</a></li>
-        <li><a href="/privacy">Privacy Policy</a></li>
-        <li><a href="/cookies">Cookie Policy</a></li>
-      </ul>
-    </div>
+    {% endfor %}
   </nav>
   <p>
-    {{ site.name }} · Coundon Hall Park · Coventry<br>
+    {{ site.name }} · {{ footer.location }}<br>
     {{ site.email }}
   </p>
   <p class="footer-charity">

@@ -1,0 +1,64 @@
+{
+  "location": "Coundon Hall Park · Coventry",
+  "columns": [
+    {
+      "heading": "What's On",
+      "links": [
+        {
+          "label": "Events & Workshops",
+          "url": "/#events"
+        }
+      ]
+    },
+    {
+      "heading": "Get Involved",
+      "links": [
+        {
+          "label": "Thrive",
+          "url": "/thrive"
+        },
+        {
+          "label": "Orchard Champions",
+          "url": "/orchard-champions"
+        },
+        {
+          "label": "Orchard Ambassadors",
+          "url": "/orchard-ambassadors"
+        },
+        {
+          "label": "Corporate Orchard Partners",
+          "url": "/corporate-orchard-partners"
+        }
+      ]
+    },
+    {
+      "heading": "About",
+      "links": [
+        {
+          "label": "About Us",
+          "url": "/about"
+        },
+        {
+          "label": "News",
+          "url": "/press-release"
+        },
+        {
+          "label": "Learning Resources",
+          "url": "/resources"
+        },
+        {
+          "label": "Contact",
+          "url": "/contact"
+        },
+        {
+          "label": "Privacy Policy",
+          "url": "/privacy"
+        },
+        {
+          "label": "Cookie Policy",
+          "url": "/cookies"
+        }
+      ]
+    }
+  ]
+}
