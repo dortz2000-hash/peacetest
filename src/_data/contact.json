@@ -1,0 +1,37 @@
+{
+  "hero": {
+    "breadcrumb": "Contact",
+    "label": "Get in Touch",
+    "title": "Contact Us"
+  },
+  "form": {
+    "heading": "We'd love to hear from you",
+    "intro": "Whether you have a question about our programmes, want to get involved, or are interested in working with us — please do reach out. We aim to respond within a few working days.",
+    "subject": "New enquiry from thepeaceorchard.co.uk",
+    "submit_label": "Send message →"
+  },
+  "access": {
+    "heading": "Access",
+    "intro": "We are committed to making the Peace Orchard as accessible as possible.",
+    "items": [
+      {
+        "icon": "location",
+        "text": "Activities take place both in the community (Thrive) and at the Orchard"
+      },
+      {
+        "icon": "transport",
+        "text": "We support transport and access needs wherever we can"
+      },
+      {
+        "icon": "heart",
+        "text": "We design sessions to be welcoming, gentle and inclusive"
+      }
+    ],
+    "note": "If you have any specific needs or questions, please get in touch — we're here to help.",
+    "location": "Coundon Hall Park, Coventry"
+  },
+  "map": {
+    "title": "Coundon Hall Park, Coventry",
+    "link_label": "Open in Google Maps ↗"
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "hero": {
+    "breadcrumb": "Thrive",
+    "label": "Wellbeing Through Nature",
+    "title": "Thrive (In the Community)"
+  },
+  "intro": {
+    "paragraphs": [
+      "Thrive takes the Peace Orchard out into the community.",
+      "We run sessions in local venues, community spaces and partner organisations—bringing nature, creativity and wellbeing activities directly to people.",
+      "It's about meeting people where they are.",
+      "Thrive is especially for those who may find it difficult to travel to the Orchard, helping everyone feel included, connected and able to take part."
+    ]
+  },
+  "quote": {
+    "text": "Meeting people where they are — in their communities, at their pace, on their terms.",
+    "cite": "The Thrive approach"
+  },
+  "how": {
+    "label": "How it works",
+    "tiles": [
+      {
+        "icon": "home",
+        "title": "Local venues",
+        "body": "Sessions run in familiar community spaces, village halls and partner organisations near you."
+      },
+      {
+        "icon": "clock",
+        "title": "Regular sessions",
+        "body": "Ongoing programme of nature, creativity and wellbeing activities through the seasons."
+      },
+      {
+        "icon": "people",
+        "title": "Open to all",
+        "body": "Designed to be welcoming, gentle and inclusive — no experience or fitness level required."
+      }
+    ]
+  },
+  "who": {
+    "label": "Who it's for",
+    "text": "Thrive is **especially for those who may find it difficult to travel to the Orchard** — whether due to mobility, health, transport or confidence. We come to you, so that nobody misses out on the benefits of nature and community connection."
+  },
+  "cta": {
+    "heading": "Ready to get involved?",
+    "text": "Find an upcoming Thrive session near you, or get in touch to find out more.",
+    "buttons": [
+      {
+        "label": "Contact us",
+        "url": "/contact",
+        "style": "ghost"
+      },
+      {
+        "label": "See what's on →",
+        "url": "/#events",
+        "style": "filled"
+      }
+    ]
+  }
+}

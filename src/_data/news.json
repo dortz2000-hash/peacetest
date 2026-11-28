@@ -1,0 +1,81 @@
+{
+  "meta": {
+    "description": "The Coventry Peace Orchard has received The King's Award for Voluntary Service, the highest national recognition for volunteer groups. Read the full press release.",
+    "summary": "The Coventry Peace Orchard has received The King's Award for Voluntary Service, the highest national recognition for volunteer groups.",
+    "date_published": "2026-11-14",
+    "date_modified": "2026-11-14"
+  },
+  "hero": {
+    "breadcrumb": "Press Release",
+    "label": "Press Release",
+    "title": "The Peace Orchard Receives The King's Award For Voluntary Service",
+    "dateline_flag": "For immediate release",
+    "dateline_text": "14th November 2026",
+    "dateline_datetime": "2026-11-14"
+  },
+  "photo": {
+    "image": "/assets/images/press-release-community.jpg",
+    "alt": "The Peace Orchard community gathered beneath the trees in the meadow at Coundon Hall Park, Coventry",
+    "caption": "The Peace Orchard community, Coundon Hall Park, Coventry",
+    "width": 1129,
+    "height": 471
+  },
+  "story": {
+    "accessible_heading": "The Peace Orchard receives The King's Award for Voluntary Service",
+    "eyebrow": "Our Story",
+    "heading": "A living legacy of peace",
+    "lead": "The Coventry Peace Orchard is a living legacy of peace, remembrance and reconciliation, inspired by the orchards of Normandy and the experiences of those who served during the Second World War.",
+    "paragraphs": [
+      "Established through the vision of D-Day veteran Dennis Davison, his legacy is now cared for by his daughter, Heather Davison, and developed by volunteers, trustees and community partners.",
+      "Located in Coundon Hall Park, Coventry, the Orchard offers approximately 3.5 acres of green space where people of all ages and backgrounds can connect through nature, creativity, learning, volunteering and shared experiences.",
+      "Our purpose is simple: to make peace something we practise in everyday life, through kindness, understanding, inclusion and care for one another and our environment."
+    ]
+  },
+  "recognition": [
+    {
+      "image": "/assets/images/kings-award-voluntary-service.png",
+      "alt": "The King's Award for Voluntary Service badge",
+      "caption": "The King's Award for",
+      "caption_line2": "Voluntary Service",
+      "width": 245,
+      "height": 247
+    },
+    {
+      "image": "/assets/images/peace-orchard-logo.png",
+      "alt": "The Peace Orchard logo",
+      "caption": "The Peace Orchard",
+      "width": 209,
+      "height": 227
+    }
+  ],
+  "award": {
+    "tag": "The Honour",
+    "heading": "The King's Award for Voluntary Service",
+    "paragraphs": [
+      "The King's Award for Voluntary Service is the highest national recognition for volunteer groups in the UK, regarded as the equivalent of an MBE for voluntary organisations.",
+      "It celebrates the extraordinary dedication of our volunteers, but it is also an honour for Coventry and its longstanding identity as a City of Peace and Reconciliation.",
+      "The Award recognises how a local community initiative can turn remembrance into positive action, bringing people together and creating a lasting legacy for future generations.",
+      "A civic celebration is being planned for January 2027, in conjunction with the Lord Mayor's Peace Committee, to recognise the Award, thank our volunteers and celebrate the Peace Orchard's contribution to Coventry's commitment to peace."
+    ],
+    "quote": "“Peace is not simply something we remember. It is something we grow together.”"
+  },
+  "contact": {
+    "eyebrow": "Press & Media Enquiries",
+    "heading": "Heather Davison",
+    "role": "Chair, Normandy Day UK / Coventry Peace Orchard",
+    "email": "heathersdavison@gmail.com",
+    "phone_label": "07973 138315",
+    "phone_link": "+447973138315",
+    "links_eyebrow": "Find Out More",
+    "links": [
+      {
+        "label": "www.thepeaceorchard.co.uk",
+        "url": "https://www.thepeaceorchard.co.uk"
+      },
+      {
+        "label": "www.normandy-day.co.uk",
+        "url": "https://www.normandy-day.co.uk"
+      }
+    ]
+  }
+}

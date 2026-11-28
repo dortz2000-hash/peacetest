@@ -1,0 +1,108 @@
+---
+layout: layouts/base.njk
+page_title: "Contact — The Peace Orchard"
+description: "Get in touch with The Peace Orchard, Coundon Hall Park, Coventry. Questions on programmes, visits or partnerships — we reply within a few working days."
+canonical: "https://thepeaceorchard.co.uk/contact"
+css: "/assets/css/contact.css"
+navRoot: true
+eventsHref: "/#events"
+---
+<section class="page-hero">
+  <div class="breadcrumb">
+    <a href="/">Home</a>
+    <span>›</span>
+    <strong>{{ contact.hero.breadcrumb }}</strong>
+  </div>
+  <span class="page-hero-label">{{ contact.hero.label }}</span>
+  <h1>{{ contact.hero.title }}</h1>
+  <div class="page-hero-divider"></div>
+</section>
+
+<main class="page-content">
+  <div class="contact-grid">
+
+    <div class="contact-card">
+      <h2>{{ contact.form.heading }}</h2>
+      <div class="divider-line"></div>
+      <p>{{ contact.form.intro }}</p>
+
+      <a class="email-pill" href="mailto:{{ site.email }}">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="2" y="4" width="20" height="16" rx="2"/><polyline points="2,4 12,13 22,4"/>
+        </svg>
+        {{ site.email }}
+      </a>
+
+      <form method="POST" action="{{ site.form_endpoint }}">
+        <input type="hidden" name="_subject" value="{{ contact.form.subject }}">
+        <input type="hidden" name="_next" value="{{ site.thank_you_url }}">
+        <input type="hidden" name="_captcha" value="false">
+        <input type="hidden" name="_template" value="table">
+        <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <div class="form-group">
+          <label for="name">Your name</label>
+          <input type="text" id="name" name="name" placeholder="Your name" required>
+        </div>
+        <div class="form-group">
+          <label for="email">Your email address</label>
+          <input type="email" id="email" name="email" placeholder="Your email address" required>
+        </div>
+        <div class="form-group">
+          <label for="message">Your message</label>
+          <textarea id="message" name="message" placeholder="Your message" required></textarea>
+        </div>
+        <button type="submit" class="btn-submit">{{ contact.form.submit_label }}</button>
+      </form>
+    </div>
+
+    <div class="contact-card">
+      <h2>{{ contact.access.heading }}</h2>
+      <div class="divider-line"></div>
+      <p>{{ contact.access.intro }}</p>
+
+      <ul class="access-rows">
+        {% for item in contact.access.items %}
+        <li>
+          <span class="access-icon">
+            {% if item.icon == "transport" %}
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="1" y="3" width="15" height="13" rx="2"/><path d="M16 8h4l3 3v5h-7V8z"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/>
+            </svg>
+            {% elif item.icon == "heart" %}
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+            </svg>
+            {% else %}
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/><circle cx="12" cy="9" r="2.5"/>
+            </svg>
+            {% endif %}
+          </span>
+          <span>{{ item.text }}</span>
+        </li>
+        {% endfor %}
+      </ul>
+
+      <p class="access-note">{{ contact.access.note }}</p>
+
+      <div class="location-line">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/><circle cx="12" cy="9" r="2.5"/>
+        </svg>
+        {{ contact.access.location }}
+      </div>
+
+      <iframe
+        class="map-embed"
+        src="https://www.google.com/maps?q={{ site.map_query }}&z=16&output=embed"
+        allowfullscreen=""
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"
+        title="{{ contact.map.title }}">
+      </iframe>
+
+      <a class="map-link" href="https://www.google.com/maps?q={{ site.map_query }}" target="_blank" rel="noopener">{{ contact.map.link_label }}</a>
+    </div>
+
+  </div>
+</main>

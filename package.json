@@ -10,6 +10,7 @@
   },
   "devDependencies": {
     "@11ty/eleventy": "^3.1.8",
-    "@sveltia/cms": "^5.0.3"
+    "@sveltia/cms": "^5.0.3",
+    "markdown-it": "^14.3.3"
   }
 }

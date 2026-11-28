@@ -1,0 +1,88 @@
+<header class="page-hero">
+  <div class="breadcrumb">
+    <a href="/">Home</a>
+    <span>›</span>
+    <strong>{{ legal.hero.breadcrumb }}</strong>
+  </div>
+  <span class="page-hero-label">{{ legal.hero.label }}</span>
+  <h1>{{ legal.hero.title }}</h1>
+  <div class="page-hero-divider"></div>
+  <p class="legal-dateline">{{ legal.hero.dateline_prefix }} <time datetime="{{ legal.hero.dateline_datetime }}">{{ legal.hero.dateline_text }}</time></p>
+</header>
+
+<nav aria-label="Page sections" class="anchor-nav">
+  <div class="anchor-nav-inner">
+    {% for section in legal.sections %}
+    {% if section.nav_label %}
+    <a class="anchor-nav-link" href="#{{ section.id }}">{{ section.nav_label }}</a>
+    {% endif %}
+    {% endfor %}
+    {% if legal.contact.nav_label %}
+    <a class="anchor-nav-link" href="#{{ legal.contact.id }}">{{ legal.contact.nav_label }}</a>
+    {% endif %}
+  </div>
+</nav>
+
+<main class="legal-wrap">
+
+  <p class="legal-lead">{{ legal.lead }}</p>
+
+  <div class="legal-meta">
+    {% for item in legal.meta %}
+    <div>
+      <span>{{ item.label }}</span>
+      {% if item.url %}
+      <a href="{{ item.url }}">{{ item.value }}</a>
+      {% else %}
+      <strong>{{ item.value }}</strong>
+      {% endif %}
+    </div>
+    {% endfor %}
+  </div>
+
+  {% for section in legal.sections %}
+  <section class="legal-section" id="{{ section.id }}">
+    <span class="section-eyebrow">{{ section.eyebrow }}</span>
+    <h2>{{ section.heading }}</h2>
+    <div class="section-divider-line"></div>
+    {{ section.body | markdown | safe }}
+    {% if section.note %}
+    <div class="legal-note">
+      {{ section.note | markdown | safe }}
+    </div>
+    {% endif %}
+  </section>
+  {% endfor %}
+
+  <aside class="legal-contact" id="{{ legal.contact.id }}" aria-labelledby="contact-heading">
+    <div>
+      <span class="contact-eyebrow">{{ legal.contact.eyebrow }}</span>
+      <h2 id="contact-heading">{{ legal.contact.heading }}</h2>
+      {% for paragraph in legal.contact.paragraphs %}
+      {{ paragraph | markdown | safe }}
+      {% endfor %}
+    </div>
+    <div>
+      <span class="contact-eyebrow">{{ legal.contact.aside_eyebrow }}</span>
+      {% if legal.contact.address.length %}
+      <address>
+        {% for line in legal.contact.address %}{{ line }}{% if not loop.last %}<br>{% endif %}{% endfor %}
+      </address>
+      {% endif %}
+      {% for link in legal.contact.links %}
+      <p><a href="{{ link.url }}">{{ link.label }}</a></p>
+      {% endfor %}
+    </div>
+  </aside>
+
+  <div class="related-policies">
+    {% for link in legal.related %}
+    <a href="{{ link.url }}">{{ link.label }}</a>
+    {% endfor %}
+  </div>
+
+</main>
+
+{% block scripts %}
+<script src="/assets/js/legal-1.js"></script>
+{% endblock %}

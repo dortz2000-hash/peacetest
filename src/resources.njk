@@ -1,0 +1,65 @@
+---
+layout: layouts/base.njk
+page_title: "Learning Resources — The Peace Orchard"
+description: "Free peace education resources for schools, community projects and youth organisations — helping children and young people take action that makes a difference."
+canonical: "https://thepeaceorchard.co.uk/resources"
+css: "/assets/css/resources.css"
+navRoot: true
+eventsHref: "/#events"
+---
+<section class="page-hero">
+  <div class="breadcrumb">
+    <a href="/">Home</a>
+    <span>›</span>
+    <strong>{{ resources.hero.breadcrumb }}</strong>
+  </div>
+  <span class="page-hero-label">{{ resources.hero.label }}</span>
+  <h1>{{ resources.hero.title }}</h1>
+  <div class="page-hero-divider"></div>
+  <p class="page-hero-intro">{{ resources.hero.intro }}</p>
+</section>
+
+<main>
+
+  <section class="intro-band">
+    <div class="intro-band-inner">
+      <div class="intro-body">
+        {% for paragraph in resources.intro.paragraphs %}
+        <p>{{ paragraph }}</p>
+        {% endfor %}
+      </div>
+      <div class="aims-card">
+        <span class="aims-label">{{ resources.aims.label }}</span>
+        <ul class="aims-list">
+          {% for aim in resources.aims.items %}
+          <li>
+            <span class="aims-dot"></span>
+            <span>{{ aim }}</span>
+          </li>
+          {% endfor %}
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="browse-section">
+    <div class="browse-inner">
+      <span class="browse-label">{{ resources.browse.label }}</span>
+      <div class="resource-grid">
+
+        {% for card in resources.browse.cards %}
+        <div class="resource-card">
+          <span class="card-number">{{ card.number }}</span>
+          <h3>{{ card.title }}</h3>
+          <p>{{ card.description }}</p>
+          <div class="card-footer">
+            <a class="card-link" href="{{ card.link }}">{{ card.link_label }} <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12,5 19,12 12,19"/></svg></a>
+          </div>
+        </div>
+        {% endfor %}
+
+      </div>
+    </div>
+  </section>
+
+</main>

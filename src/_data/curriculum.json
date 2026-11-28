@@ -1,0 +1,165 @@
+{
+  "hero": {
+    "breadcrumb": "The Orchard in the curriculum",
+    "label": "Learning Resources",
+    "title": "The Orchard in the curriculum",
+    "intro": "The Coventry Peace Orchard is a place of learning, commemoration, therapy and peace. The ideas below are from Cardinal Newman Catholic secondary school, which makes regular use of the Orchard for practical curriculum activities."
+  },
+  "info": [
+    {
+      "icon": "location",
+      "text": "Coundon Hall Park, Coventry — car park just off Tamworth Road, opposite the junction with Sandpits Lane."
+    },
+    {
+      "icon": "info",
+      "text": "Four on-site information panels covering the story, the Battle of Normandy, wildlife, and orchard management — each with QR codes linking to this site."
+    },
+    {
+      "icon": "email",
+      "text": "For enquiries and permissions about activities at the Peace Orchard email",
+      "link": {
+        "label": "contact@normandy-day.co.uk",
+        "url": "mailto:contact@normandy-day.co.uk"
+      }
+    }
+  ],
+  "filters": [
+    {
+      "value": "all",
+      "label": "All subjects"
+    },
+    {
+      "value": "arts",
+      "label": "Arts"
+    },
+    {
+      "value": "sciences",
+      "label": "Sciences"
+    },
+    {
+      "value": "humanities",
+      "label": "Humanities"
+    },
+    {
+      "value": "send",
+      "label": "SEND & inclusion"
+    }
+  ],
+  "subjects": [
+    {
+      "category": "humanities",
+      "tag": "English",
+      "title": "Creative & descriptive writing",
+      "body": "The Orchard can inspire creative, narrative and descriptive writing and poetry. Students have visited to enhance understanding of the Romantic Movement and how natural settings inspired poets such as Wordsworth and Keats.",
+      "tags": "Outdoor learning · Creative writing"
+    },
+    {
+      "category": "humanities",
+      "tag": "History",
+      "title": "D-Day & the Battle of Normandy",
+      "body": "The Orchard was inspired by D-Day veteran Dennis Davison (1923–2019), who established a permanent legacy to the Battle of Normandy. Dennis's story brings alive the facts of 20th century history.",
+      "tags": "Commemoration · Living history"
+    },
+    {
+      "category": "sciences",
+      "tag": "Science",
+      "title": "Ecology & environmental education",
+      "body": "Soil, vegetation and wildlife can be used for science projects — identifying, counting and recording plant or insect species. On-site panels include a map of native apple species and information about local insects, plants and animals.",
+      "tags": "Fieldwork · Species identification"
+    },
+    {
+      "category": "sciences",
+      "tag": "Maths",
+      "title": "Measuring & plant density",
+      "body": "Simple calculations are used when designing and creating wildlife habitats. Students have measured distances between trees, bulbs and wildflowers to calculate plant densities and plot locations for new planting.",
+      "tags": "Practical maths · Data collection"
+    },
+    {
+      "category": "humanities",
+      "tag": "Geography",
+      "title": "Landscape & sustainability",
+      "body": "Flora, fauna, topography, urbanisation, orienteering, the impact of human activity and sustainability. The Peace Orchard is also on the Cardinal Newman School Peace Trail.",
+      "tags": "Fieldwork · Sustainability"
+    },
+    {
+      "category": "humanities",
+      "tag": "RE",
+      "title": "Reflection, prayer & peace",
+      "body": "The Orchard has been used as a space for quiet reflection, prayer and meditation. It can be used for small group prayers or more formal acts of worship in a calm, natural setting.",
+      "tags": "Spiritual development · Wellbeing"
+    },
+    {
+      "category": "sciences",
+      "tag": "Design Technology",
+      "title": "Building for the Orchard",
+      "body": "Supervised by Coventry City Council's Park Rangers, students have designed and built rustic seats, benches, trail disks, signs, bug hotels, and bird and bat boxes. Available to all Coventry schools.",
+      "tags": "Making · Outdoor installation"
+    },
+    {
+      "category": "arts",
+      "tag": "Art",
+      "title": "Sculpture & outdoor art",
+      "body": "Students have created an apple sculpture at the main entrance. An 'Art in the Orchard' project invites schools to submit ideas for temporary, permanent or performance pieces.",
+      "tags": "Installation · Drawing from nature"
+    },
+    {
+      "category": "arts",
+      "tag": "Drama",
+      "title": "Performance in the Orchard",
+      "body": "The Peace Orchard offers stunning backdrops for outdoor performance. Cardinal Newman students performed A Midsummer Night's Dream to an invited audience on a summer evening in 2019.",
+      "tags": "Outdoor theatre · Performance"
+    },
+    {
+      "category": "arts",
+      "tag": "Music",
+      "title": "Peace Picnics & live music",
+      "body": "The Orchard has hosted Peace Picnics on D-Day anniversaries, including performances by musicians, dancers and singers. In summer 2019 it hosted a Bands in the Park concert.",
+      "tags": "Performance · Community events"
+    },
+    {
+      "category": "sciences",
+      "tag": "PE",
+      "title": "Outdoor exercise & mindfulness",
+      "body": "The Orchard's parkland location makes it ideal for green gym, walking, running or mindfulness activities. The benefits of being close to nature for physical and mental health are widely acknowledged.",
+      "tags": "Active learning · Wellbeing"
+    },
+    {
+      "category": "sciences",
+      "tag": "IT",
+      "title": "Digital & QR learning",
+      "body": "The Peace Orchard website prepares pupils for visits and QR codes keep them connected on site. We welcome photographs and short films taken by pupils, and may ask permission to feature them here.",
+      "tags": "Digital literacy · Content creation"
+    },
+    {
+      "category": "send",
+      "tag": "SEND",
+      "title": "Outdoor classroom for SEND",
+      "body": "A calm natural environment where SEND pupils can achieve many of their learning outcomes outdoors. A change of scenery and contact with nature can shift the learning outlook for some pupils.",
+      "tags": "Inclusion · Outdoor learning"
+    },
+    {
+      "category": "send",
+      "tag": "Behaviour support",
+      "title": "Learning outdoors",
+      "body": "Pupils who struggle in a classroom can flourish outdoors. City Council Park Rangers are skilled at arranging outdoor activities that get the best out of pupils in a natural environment.",
+      "tags": "Inclusion · Pastoral support"
+    }
+  ],
+  "cta": {
+    "heading": "Plan a visit for your school",
+    "text": "We welcome visits from all Coventry schools and can help you plan activities across the curriculum. The Orchard is free to visit and our Park Rangers can support a wide range of outdoor learning sessions.",
+    "email": "contact@normandy-day.co.uk",
+    "buttons": [
+      {
+        "label": "Contact us →",
+        "url": "/contact",
+        "style": "filled"
+      },
+      {
+        "label": "See what's on",
+        "url": "/#events",
+        "style": "ghost"
+      }
+    ]
+  }
+}

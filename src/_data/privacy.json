@@ -1,0 +1,132 @@
+{
+  "hero": {
+    "breadcrumb": "Privacy Policy",
+    "label": "Legal",
+    "title": "Privacy Policy",
+    "dateline_prefix": "Last updated",
+    "dateline_text": "12th November 2026",
+    "dateline_datetime": "2026-11-12"
+  },
+  "lead": "The Peace Orchard is a community space rooted in peace, remembrance and reconciliation. We are committed to protecting the privacy of everyone who visits our website, contacts us or takes part in our activities. This policy explains what personal information we collect, why we collect it, and the choices and rights you have.",
+  "meta": [
+    {
+      "label": "Data controller",
+      "value": "Normandy Day UK"
+    },
+    {
+      "label": "Registered charity",
+      "value": "1141789"
+    },
+    {
+      "label": "Privacy contact",
+      "value": "hello@thepeaceorchard.co.uk",
+      "url": "mailto:hello@thepeaceorchard.co.uk"
+    }
+  ],
+  "sections": [
+    {
+      "id": "who-we-are",
+      "eyebrow": "01",
+      "heading": "Who we are",
+      "nav_label": "Who We Are",
+      "body": "thepeaceorchard.co.uk is operated by Normandy Day UK, the registered charity that runs The Peace Orchard at Coundon Hall Park, Coventry. In this policy, “we”, “us” and “our” refer to Normandy Day UK.\n\nWe are the data controller for personal information collected through this website. That means we are responsible for deciding how your information is used and for keeping it safe.\n\nYou can contact us about privacy at [hello@thepeaceorchard.co.uk](mailto:hello@thepeaceorchard.co.uk), or write to us at The Peace Orchard, Coundon Hall Park, Waste Lane, Coventry CV6 2EH."
+    },
+    {
+      "id": "what-we-collect",
+      "eyebrow": "02",
+      "heading": "What information we collect",
+      "nav_label": "What We Collect",
+      "body": "### Information you give to us\n\nWhen you use our contact form, subscribe to our newsletter or get in touch with us, you may give us:\n\n- your name;\n- your email address;\n- your telephone number, if you choose to provide it or contact us by phone;\n- the content of your message or enquiry; and\n- any other information you choose to include in your correspondence with us.\n\nIf you contact us about volunteering, a school visit, a partnership or an event, we may also hold information about your organisation, role or the arrangements we are making with you.\n\n### Information collected automatically\n\nLike most websites, our hosting provider may record standard technical information when you visit, such as your IP address, browser type, device type, the pages you request and the date and time of your visit. This information is used to deliver the website, keep it secure and understand and fix technical problems.\n\nWe do not use analytics, advertising or profiling tools on this website, and we do not collect payment card details through it."
+    },
+    {
+      "id": "how-we-use",
+      "eyebrow": "03",
+      "heading": "How we use your information",
+      "nav_label": "How We Use It",
+      "body": "We use personal information to:\n\n- respond to your enquiries and provide the information you ask for;\n- send you our newsletter and updates, where you have asked to receive them;\n- provide information about our events, programmes, volunteering and partnership opportunities;\n- manage our relationships with volunteers, schools, partners and supporters;\n- keep our website secure and reliable; and\n- meet our legal, accounting and charity obligations.\n\nWe will not sell, rent or trade your personal information. We will only send you marketing or fundraising messages where we have a lawful basis to do so, and you can ask us to stop at any time."
+    },
+    {
+      "id": "lawful-basis",
+      "eyebrow": "04",
+      "heading": "Our lawful basis",
+      "body": "Under UK data protection law, we need a lawful basis to use your personal information. The bases we rely on are:\n\n- **Legitimate interests** — to respond to enquiries, run and promote the charity, manage our activities and keep our website secure. We balance these interests against your rights and expectations.\n- **Consent** — to send you our newsletter or other updates where you have opted in. You can withdraw your consent at any time.\n- **Legal obligation** — to keep financial, Gift Aid and other records where the law or charity regulation requires it.\n\nWhere we rely on consent, you can withdraw it by emailing [hello@thepeaceorchard.co.uk](mailto:hello@thepeaceorchard.co.uk) or by using the unsubscribe link in any newsletter we send."
+    },
+    {
+      "id": "cookies",
+      "eyebrow": "05",
+      "heading": "Cookies and similar technologies",
+      "body": "We keep our use of cookies to a minimum. This website does not use advertising, analytics or profiling cookies. Some embedded third-party content — in particular the Google Map on our Contact page — may set cookies when it loads.\n\nFor full details of the cookies that may be used and how to manage them, please read our [Cookie Policy](/cookies)."
+    },
+    {
+      "id": "sharing",
+      "eyebrow": "06",
+      "heading": "Sharing your information",
+      "nav_label": "Sharing",
+      "body": "We do not sell or share your personal information for other organisations’ marketing. We may share it with trusted service providers who help us run the website and respond to you, including:\n\n- **FormSubmit** — processes contact form and newsletter submissions and delivers them to our email inbox;\n- **Netlify** — hosts this website and may process standard server log information;\n- **Google Fonts** — delivers the fonts used on this website;\n- **Google Maps** — displays the map on our Contact page and may collect information or set cookies when the map loads;\n- **Instagram and Facebook** — if you follow the links on our website, those platforms will process your information under their own privacy policies.\n\nThese providers only process information as necessary to provide their services to us. Some of them are based outside the UK. Where information is transferred outside the UK, we take steps to ensure that appropriate safeguards are in place under data protection law.\n\nWe may also disclose information if we are required to do so by law, or where it is necessary to protect the rights, safety or property of The Peace Orchard, our volunteers or others."
+    },
+    {
+      "id": "retention",
+      "eyebrow": "07",
+      "heading": "How long we keep your information",
+      "body": "We keep personal information only for as long as we need it for the purpose we collected it, or as long as the law requires.\n\n- **Enquiries and correspondence** — kept while we deal with your enquiry and for a reasonable period afterwards, then deleted or anonymised.\n- **Newsletter subscriptions** — kept until you unsubscribe or ask us to delete your details.\n- **Financial and Gift Aid records** — kept for at least six years for accounting purposes. Gift Aid declarations and transactions are kept for at least twelve years after the declaration is no longer valid.\n\nWhen information is no longer needed, we delete or anonymise it securely."
+    },
+    {
+      "id": "your-rights",
+      "eyebrow": "08",
+      "heading": "Your rights",
+      "nav_label": "Your Rights",
+      "body": "You have rights under UK data protection law, including the right to:\n\n- ask for a copy of the personal information we hold about you;\n- ask us to correct information that is inaccurate or incomplete;\n- ask us to delete your information in certain circumstances;\n- ask us to restrict or object to how we use your information;\n- ask for your information in a portable format;\n- withdraw consent where we rely on it; and\n- complain to the Information Commissioner’s Office (ICO).\n\nTo exercise any of these rights, email [hello@thepeaceorchard.co.uk](mailto:hello@thepeaceorchard.co.uk). We may ask for proof of identity so that we can protect your information. We aim to respond within one month.",
+      "note": "**Complaints.** If you are unhappy with how we have handled your information, please contact us first so that we can try to put things right. You also have the right to complain to the ICO at [ico.org.uk](https://ico.org.uk) or on 0303 123 1113."
+    },
+    {
+      "id": "security",
+      "eyebrow": "09",
+      "heading": "Keeping your information secure",
+      "body": "We take reasonable technical and organisational measures to protect personal information against loss, misuse and unauthorised access. Our website is served over a secure HTTPS connection, and access to messages sent through our forms is limited to those who need it.\n\nNo method of transmission over the internet is completely secure. Please be mindful of the information you include in emails and online forms."
+    },
+    {
+      "id": "children",
+      "eyebrow": "10",
+      "heading": "Children and young people",
+      "body": "Our website is used by schools, families and community groups, but it is not directed at children. We do not knowingly collect personal information from children through this website.\n\nIf you are under 16, please ask a parent, guardian or teacher before sending us personal information. If you believe that a child has sent us personal information, please contact us and we will delete it."
+    },
+    {
+      "id": "changes",
+      "eyebrow": "11",
+      "heading": "Changes to this policy",
+      "body": "We may update this policy from time to time to reflect changes in our activities or the law. The date at the top of this page shows when it was last updated. If we make a significant change, we will make that clear on this page."
+    }
+  ],
+  "contact": {
+    "id": "contact",
+    "nav_label": "Contact",
+    "eyebrow": "Privacy Enquiries",
+    "heading": "Contact us",
+    "paragraphs": [
+      "Email [hello@thepeaceorchard.co.uk](mailto:hello@thepeaceorchard.co.uk)",
+      "We aim to respond to privacy questions within one month."
+    ],
+    "aside_eyebrow": "Write to us",
+    "address": [
+      "The Peace Orchard",
+      "Coundon Hall Park",
+      "Waste Lane",
+      "Coventry CV6 2EH"
+    ],
+    "links": []
+  },
+  "related": [
+    {
+      "label": "Cookie Policy",
+      "url": "/cookies"
+    },
+    {
+      "label": "Contact the Orchard",
+      "url": "/contact"
+    },
+    {
+      "label": "About Us",
+      "url": "/about"
+    }
+  ]
+}

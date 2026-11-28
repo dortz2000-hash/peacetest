@@ -1,0 +1,105 @@
+---
+layout: layouts/base.njk
+page_title: "The Orchard in the Curriculum — The Peace Orchard"
+description: "Practical curriculum ideas for using The Peace Orchard, developed with Cardinal Newman Catholic School in Coventry — a place of learning, commemoration and peace."
+canonical: "https://thepeaceorchard.co.uk/resources/curriculum"
+css: "/assets/css/curriculum.css"
+navRoot: true
+eventsHref: "/#events"
+---
+<section class="page-hero">
+  <div class="breadcrumb">
+    <a href="/">Home</a>
+    <span>›</span>
+    <a href="/resources">Resources</a>
+    <span>›</span>
+    <strong>{{ curriculum.hero.breadcrumb }}</strong>
+  </div>
+  <span class="page-hero-label">{{ curriculum.hero.label }}</span>
+  <h1>{{ curriculum.hero.title }}</h1>
+  <div class="page-hero-divider"></div>
+  <p class="page-hero-intro">{{ curriculum.hero.intro }}</p>
+</section>
+
+<main>
+
+  <section class="info-strip">
+    <div class="info-strip-inner">
+      {% for item in curriculum.info %}
+      <div class="info-item">
+        <span class="info-icon">
+          {% if item.icon == "info" %}
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/>
+          </svg>
+          {% elif item.icon == "email" %}
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="2" y="4" width="20" height="16" rx="2"/><polyline points="2,4 12,13 22,4"/>
+          </svg>
+          {% else %}
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/><circle cx="12" cy="9" r="2.5"/>
+          </svg>
+          {% endif %}
+        </span>
+        <p class="info-text">
+          {{ item.text }}{% if item.link and item.link.url %} <a href="{{ item.link.url }}">{{ item.link.label }}</a>{% endif %}
+        </p>
+      </div>
+      {% endfor %}
+    </div>
+  </section>
+
+  <section class="filter-bar" aria-label="Filter subjects">
+    <div class="filter-bar-inner">
+      {% for filter in curriculum.filters %}
+      <button class="filter-pill{% if filter.value == 'all' %} active{% endif %}" data-filter="{{ filter.value }}">{{ filter.label }}</button>
+      {% endfor %}
+    </div>
+  </section>
+
+  <section class="cards-section">
+    <div class="cards-inner">
+      <div class="subject-grid" id="subject-grid">
+
+        {% for subject in curriculum.subjects %}
+        <div class="subject-card" data-category="{{ subject.category }}">
+          <span class="subject-tag">{{ subject.tag }}</span>
+          <h3>{{ subject.title }}</h3>
+          <p>{{ subject.body }}</p>
+          <div class="card-footer">
+            <span class="footer-dot"></span>
+            <span class="footer-tags">{{ subject.tags }}</span>
+          </div>
+        </div>
+        {% endfor %}
+
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-band">
+    <div class="cta-band-inner">
+      <div>
+        <h2>{{ curriculum.cta.heading }}</h2>
+        <p>{{ curriculum.cta.text }}</p>
+        <a class="cta-email" href="mailto:{{ curriculum.cta.email }}">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="2" y="4" width="20" height="16" rx="2"/><polyline points="2,4 12,13 22,4"/>
+          </svg>
+          {{ curriculum.cta.email }}
+        </a>
+      </div>
+      <div class="cta-buttons">
+        {% for button in curriculum.cta.buttons %}
+        <a class="btn-{{ button.style }}" href="{{ button.url }}">{{ button.label }}</a>
+        {% endfor %}
+      </div>
+    </div>
+  </section>
+
+</main>
+
+{% block scripts %}
+<script src="/assets/js/curriculum-1.js"></script>
+{% endblock %}

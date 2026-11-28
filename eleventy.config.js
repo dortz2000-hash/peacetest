@@ -1,4 +1,12 @@
+const MarkdownIt = require("markdown-it");
+
 module.exports = function (eleventyConfig) {
+  // Rich-text fields in the CMS are stored as Markdown. These filters render
+  // them in the Nunjucks templates (Markdown-it is already Eleventy's engine).
+  const markdown = new MarkdownIt({ html: true });
+  eleventyConfig.addFilter("markdown", (content) => markdown.render(content || ""));
+  eleventyConfig.addFilter("markdownInline", (content) => markdown.renderInline(content || ""));
+
   // Assets, favicons, robots.txt and the CMS admin app are copied as-is.
   eleventyConfig.addPassthroughCopy("src/assets");
   eleventyConfig.addPassthroughCopy("src/admin");

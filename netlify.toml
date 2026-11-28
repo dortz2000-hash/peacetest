@@ -6,23 +6,9 @@
 [build.environment]
   NODE_VERSION = "22"
 
-# Clean URLs for the pages copied over from the original static site.
-# The two CMS-driven pages (home and about) already build to folder indexes.
-[[redirects]]
-  from = "/thrive"
-  to = "/thrive.html"
-  status = 200
-
-[[redirects]]
-  from = "/resources"
-  to = "/resources.html"
-  status = 200
-
-[[redirects]]
-  from = "/resources/curriculum"
-  to = "/resources/curriculum.html"
-  status = 200
-
+# Clean URLs for the pages still copied over from the original static site.
+# Pages built by Eleventy (home, about, thrive, resources, curriculum, news,
+# contact, privacy and cookies) already publish as folder indexes.
 [[redirects]]
   from = "/orchard-champions"
   to = "/orchard-champions.html"
@@ -49,34 +35,16 @@
   status = 200
 
 [[redirects]]
-  from = "/press-release"
-  to = "/press-release.html"
-  status = 200
-
-[[redirects]]
-  from = "/news"
-  to = "/press-release.html"
-  status = 200
-
-[[redirects]]
-  from = "/privacy"
-  to = "/privacy.html"
-  status = 200
-
-[[redirects]]
-  from = "/cookies"
-  to = "/cookies.html"
-  status = 200
-
-[[redirects]]
-  from = "/contact"
-  to = "/contact.html"
-  status = 200
-
-[[redirects]]
   from = "/thanks"
   to = "/thanks.html"
   status = 200
+
+# The nav and footer call the press release "News"; keep the short address
+# working and send visitors to the canonical page.
+[[redirects]]
+  from = "/news"
+  to = "/press-release/"
+  status = 301
 
 # Recovery shims from the 2026 incident: these resource detail pages were
 # already missing from the surviving Netlify deploy.

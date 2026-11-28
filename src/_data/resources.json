@@ -1,0 +1,83 @@
+{
+  "hero": {
+    "breadcrumb": "Resources",
+    "label": "Peace Education",
+    "title": "Learning resources",
+    "intro": "Resources to support the teaching of peace education to children and young people — through schools, community projects and youth organisations."
+  },
+  "intro": {
+    "paragraphs": [
+      "Peace Education can equip children and young people with the knowledge, skills and dispositions to take action that will make a difference in their own lives, their communities and the wider world.",
+      "The activities provided here can help young people and those who work with them to acquire a range of conflict resolution skills and help promote Coventry as the City of Peace and Reconciliation."
+    ]
+  },
+  "aims": {
+    "label": "This resource aims to",
+    "items": [
+      "Aid the teaching of peace education to children and young people, whether via the formal curriculum or through community and youth-based projects",
+      "Help children and young people develop their understanding of citizenship and democracy",
+      "Develop active learning in communication, interpersonal, and critical and creative thinking skills"
+    ]
+  },
+  "browse": {
+    "label": "Browse all resources",
+    "cards": [
+      {
+        "number": "01",
+        "title": "The Orchard in the curriculum",
+        "description": "Practical ideas for using the Peace Orchard for curriculum activities across 14 subjects — from English and Science to SEND, Drama and Behaviour support.",
+        "link": "/resources/curriculum",
+        "link_label": "Explore"
+      },
+      {
+        "number": "02",
+        "title": "Peace in the curriculum",
+        "description": "How peace education connects to subjects across the school curriculum — from history and RE to English, art and science.",
+        "link": "/resources/peace-in-the-curriculum",
+        "link_label": "Explore"
+      },
+      {
+        "number": "03",
+        "title": "Coventry: City of Peace and Reconciliation",
+        "description": "Coventry's unique history as a city rebuilt from the ashes of war, and its ongoing role as a global symbol of peace and reconciliation.",
+        "link": "/resources/coventry-city-of-peace",
+        "link_label": "Explore"
+      },
+      {
+        "number": "04",
+        "title": "Conflict resolution",
+        "description": "Practical activities and frameworks to help young people understand conflict, develop empathy and build skills for peaceful resolution.",
+        "link": "/resources/conflict-resolution",
+        "link_label": "Explore"
+      },
+      {
+        "number": "05",
+        "title": "Developing inner peace",
+        "description": "Approaches to mindfulness, reflection and emotional wellbeing — helping young people find calm and build resilience from within.",
+        "link": "/resources/developing-inner-peace",
+        "link_label": "Explore"
+      },
+      {
+        "number": "06",
+        "title": "Remember & commemorate",
+        "description": "Resources to support remembrance and commemoration — exploring the significance of D-Day, the Battle of Normandy, and the legacy of those who served.",
+        "link": "/resources/remember-and-commemorate",
+        "link_label": "Explore"
+      },
+      {
+        "number": "07",
+        "title": "Peace museums",
+        "description": "A guide to peace museums in the UK and internationally — places dedicated to telling the stories of conflict, reconciliation and hope.",
+        "link": "/resources/peace-museums",
+        "link_label": "Explore"
+      },
+      {
+        "number": "08",
+        "title": "Films by school students",
+        "description": "Short films made by young people exploring themes of peace, remembrance and community — created as part of school visits to the Orchard.",
+        "link": "/resources/films-by-school-students",
+        "link_label": "Explore"
+      }
+    ]
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "hero": {
+    "breadcrumb": "Cookie Policy",
+    "label": "Legal",
+    "title": "Cookie Policy",
+    "dateline_prefix": "Last updated",
+    "dateline_text": "12th November 2026",
+    "dateline_datetime": "2026-11-12"
+  },
+  "lead": "Cookies are small files that websites can place on your device to help them work, remember your preferences or understand how a site is used. This policy explains the very limited role cookies play on thepeaceorchard.co.uk, and how you can control them.",
+  "meta": [
+    {
+      "label": "Advertising cookies",
+      "value": "None"
+    },
+    {
+      "label": "Analytics cookies",
+      "value": "None"
+    },
+    {
+      "label": "Third-party content",
+      "value": "Google Maps"
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-are-cookies",
+      "eyebrow": "01",
+      "heading": "What are cookies?",
+      "nav_label": "What Are Cookies",
+      "body": "Cookies are small text files stored on your computer, tablet or phone when you visit a website. They are widely used to make websites work, to remember choices you have made, and to provide information to the people who run the site.\n\nSome cookies are set by the website you are visiting (“first-party cookies”). Others are set by services that provide content or functionality on that site (“third-party cookies”). Similar technologies, such as local storage, may be used for comparable purposes.\n\nFor more general information about cookies, visit [allaboutcookies.org](https://www.allaboutcookies.org)."
+    },
+    {
+      "id": "cookies-we-use",
+      "eyebrow": "02",
+      "heading": "Cookies we use",
+      "nav_label": "Cookies We Use",
+      "body": "This website does not use advertising, analytics or profiling cookies. We do not use cookies to track you across other websites, and we do not sell information collected through cookies.\n\nThe pages of this website are served without setting first-party cookies of our own. The only cookies you may encounter come from the third-party services described below, and only when those services are loaded or used.",
+      "note": "**In short:** no advertising cookies, no analytics cookies and no cross-site tracking. The main third-party cookie source is the Google Map embedded on our Contact page."
+    },
+    {
+      "id": "third-party",
+      "eyebrow": "03",
+      "heading": "Third-party cookies and embedded content",
+      "nav_label": "Third-Party Cookies",
+      "body": "Some services we use may set their own cookies or similar technologies. We do not control these cookies, and their duration and purpose are set by the relevant provider.\n\n| Provider | Purpose | When it may be set | Duration |\n| --- | --- | --- | --- |\n| **Google Maps**<br>google.com | Displays the interactive location map and remembers map preferences. Google may also use security and consent-related cookies. | When the embedded map loads on our Contact page. | Varies; some Google cookies last up to two years. See Google’s cookie policy. |\n| **FormSubmit**<br>formsubmit.co | Delivers contact form and newsletter submissions to our email inbox. FormSubmit may use cookies or similar technologies while processing a submission. | When you submit a form or are redirected after submitting. | Set by FormSubmit. See its privacy policy. |\n| **Google Fonts**<br>fonts.googleapis.com<br>fonts.gstatic.com | Delivers the typefaces used on this website. Google receives the technical request, including your IP address, but Google Fonts does not set cookies for font delivery. | When a page loads. | No cookies set for font delivery. |\n\nYou can read more about how these providers handle information in their own policies:\n\n- [Google Privacy Policy](https://policies.google.com/privacy) and [Google cookie information](https://policies.google.com/technologies/cookies);\n- [FormSubmit Privacy Policy](https://formsubmit.co/privacy);\n- [Netlify Privacy Policy](https://www.netlify.com/privacy/) (our website host).\n\nLinks to Instagram and Facebook are ordinary links. If you choose to follow them, those platforms may set cookies under their own policies; we do not embed their content on this site."
+    },
+    {
+      "id": "managing",
+      "eyebrow": "04",
+      "heading": "Managing cookies",
+      "nav_label": "Managing Cookies",
+      "body": "You can control and delete cookies through your browser settings. Most browsers let you block cookies, delete existing cookies, or ask for permission before accepting them. The help pages for the main browsers are a good starting point:\n\n- [Google Chrome](https://support.google.com/chrome/answer/95647)\n- [Safari](https://support.apple.com/en-gb/guide/safari/sfri11471/mac)\n- [Mozilla Firefox](https://support.mozilla.org/en-US/kb/cookies-information-websites-store-on-your-computer)\n- [Microsoft Edge](https://support.microsoft.com/en-us/microsoft-edge/delete-cookies-in-microsoft-edge-63947406-40ac-c3b8-57b9-2a946a29ae09)\n\nBlocking all cookies may affect how some websites work. On this site, blocking third-party cookies may prevent the Google Map on our Contact page from displaying correctly. You can still find us using the written address or the “Open in Google Maps” link.\n\nIf you use a shared device, you may also want to clear cookies and browsing data when you have finished."
+    },
+    {
+      "id": "changes",
+      "eyebrow": "05",
+      "heading": "Changes to this policy",
+      "body": "We may update this Cookie Policy if our website or the services we use change. The date at the top of this page shows when it was last updated."
+    }
+  ],
+  "contact": {
+    "id": "contact",
+    "nav_label": "Contact",
+    "eyebrow": "Cookie Questions",
+    "heading": "Contact us",
+    "paragraphs": [
+      "Email [hello@thepeaceorchard.co.uk](mailto:hello@thepeaceorchard.co.uk)",
+      "We are happy to explain how the website works or help with a privacy request."
+    ],
+    "aside_eyebrow": "Read next",
+    "address": [],
+    "links": [
+      {
+        "label": "Privacy Policy",
+        "url": "/privacy"
+      },
+      {
+        "label": "Contact the Orchard",
+        "url": "/contact"
+      }
+    ]
+  },
+  "related": [
+    {
+      "label": "Privacy Policy",
+      "url": "/privacy"
+    },
+    {
+      "label": "Contact the Orchard",
+      "url": "/contact"
+    },
+    {
+      "label": "About Us",
+      "url": "/about"
+    }
+  ]
+}

@@ -16,7 +16,7 @@ If you do not have access, ask the site administrator to invite you.
 1. Open the `/admin/` address in your browser.
 2. Choose **Sign In with GitHub**.
 3. Sign in to GitHub if asked, and approve access.
-4. You will see three sections in the left-hand menu: **Home page**, **About page** and **Site settings**.
+4. You will see these sections in the left-hand menu: **Home page**, **About page**, **Thrive page**, **Resources page**, **Curriculum page**, **News**, **Contact page**, **Legal pages**, **Footer** and **Site settings**.
 
 ## Making a change
 
@@ -28,7 +28,7 @@ If you do not have access, ask the site administrator to invite you.
 
 Every saved change is stored in GitHub, so there is a record of who changed what and when. If something goes wrong, the previous version can be restored.
 
-## The three sections
+## The sections
 
 ### Home page
 
@@ -48,6 +48,59 @@ Every saved change is stored in GitHub, so there is a record of who changed what
 - **Our story introduction** — the heading and introduction above the timeline.
 - **Timeline** — year, milestone title, description and an optional note. Clear the note to remove a placeholder label.
 - **Closing call to action** — the text and button at the end.
+
+### Thrive page
+
+- **Page heading** — the breadcrumb, small label and heading.
+- **Introduction** — the paragraphs beside the quote.
+- **Pull quote** — the quote and its attribution.
+- **How it works** — the three cards. Each has an icon, a title and a description.
+- **Who it's for** — the small label and the highlighted paragraph.
+- **Closing call to action** — the heading, text and two buttons.
+
+### Resources page
+
+- **Page heading** — the label, heading and introduction at the top.
+- **Introduction band** — the two introductory paragraphs and the “This resource aims to” list.
+- **Resource cards** — the eight cards. Each has a number, title, description and link.
+
+### Curriculum page
+
+- **Page heading** — the label, heading and introduction.
+- **Practical information strip** — the three notes at the top, with an optional link on each.
+- **Subject filters** — the buttons above the cards. Keep the filter values unchanged so the buttons continue to match the cards.
+- **Subject cards** — each card's subject, title, description, filter category and footer tags.
+- **Plan a visit** — the closing heading, text, email address and buttons.
+
+### News
+
+- **Search and social details** — the page description, short summary and dates used by search engines.
+- **Article heading** — the breadcrumb, label, headline and dateline.
+- **Lead photograph** — the photograph, its description, caption and dimensions.
+- **Main story** — the small label, heading, opening paragraph and further paragraphs.
+- **Award and organisation logos** — the two logo cards.
+- **The honour** — the award panel text and quote.
+- **Press contact** — the name, role, email address, phone number and further links.
+
+### Contact page
+
+- **Page heading** — the breadcrumb, label and heading.
+- **Contact form** — the form heading, introduction, email subject and button text.
+- **Access** — the three access points, closing note and location line.
+- **Map** — the map title and link text. The map coordinates are in **Site settings**.
+
+### Legal pages
+
+The **Privacy Policy** and **Cookie Policy** are edited separately. Each has a heading, introduction, summary box, sections and a contact block.
+
+The section text is written in Markdown. You can use:
+
+- `##` before a line to make a sub-heading;
+- `-` at the start of a line to make a bullet list;
+- `[link text](https://example.com)` to make a link;
+- `**two asterisks**` around words to make them bold.
+
+Leave the **Section anchor** unchanged unless a developer asks you to change it — the links at the top of the page use it.
 
 ### Site settings
 
@@ -81,4 +134,4 @@ Check that you are signed in with the GitHub account that has write access. If y
 Ask the administrator to check that your GitHub account has been invited to the repository, and that the GitHub sign-in has been set up for this site.
 
 **Can I edit the other pages?**
-Not yet. Thrive, Resources, News, Contact and the legal pages are still the original static pages. They are the next stage of the migration.
+The programme pages (Orchard Champions, Orchard Ambassadors, Corporate Programmes, Corporate Orchard Partners and Commission Us) and the thank-you page are still the original static pages. Everything else — Home, About, Thrive, Resources, Curriculum, News, Contact and the legal pages — can be edited here.

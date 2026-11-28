@@ -1,0 +1,99 @@
+---
+layout: layouts/base.njk
+page_title: "Thrive — The Peace Orchard"
+description: "Thrive takes The Peace Orchard out into the community — nature, creativity and wellbeing sessions run in local venues and partner spaces across Coventry."
+canonical: "https://thepeaceorchard.co.uk/thrive"
+css: "/assets/css/thrive.css"
+navRoot: true
+eventsHref: "/#events"
+---
+<section class="page-hero">
+  <div class="breadcrumb">
+    <a href="/">Home</a>
+    <span>›</span>
+    <a href="/thrive">Get Involved</a>
+    <span>›</span>
+    <strong>{{ thrive.hero.breadcrumb }}</strong>
+  </div>
+  <span class="page-hero-label">{{ thrive.hero.label }}</span>
+  <h1>{{ thrive.hero.title }}</h1>
+  <div class="page-hero-divider"></div>
+  <div class="scroll-indicator">
+    <div class="scroll-indicator-rule">
+      <span class="scroll-chevron">
+        <svg width="20" height="12" viewBox="0 0 20 12" fill="none" stroke="rgba(245,240,232,0.75)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+          <polyline points="2,2 10,10 18,2"/>
+        </svg>
+      </span>
+    </div>
+  </div>
+</section>
+
+<main>
+
+  <section class="thrive-hero">
+    <div class="thrive-hero-inner">
+      <div class="thrive-hero-text">
+        {% for paragraph in thrive.intro.paragraphs %}
+        <p>{{ paragraph }}</p>
+        {% endfor %}
+      </div>
+      <div class="pull-quote-card">
+        <span class="pull-quote-mark">"</span>
+        <blockquote>{{ thrive.quote.text }}</blockquote>
+        <cite>{{ thrive.quote.cite }}</cite>
+      </div>
+    </div>
+  </section>
+
+  <section class="how-it-works">
+    <div class="how-inner">
+      <span class="section-label">{{ thrive.how.label }}</span>
+      <div class="tiles-grid">
+        {% for tile in thrive.how.tiles %}
+        <div class="tile">
+          <div class="tile-icon">
+            {% if tile.icon == "clock" %}
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="10"/><polyline points="12,6 12,12 16,14"/>
+            </svg>
+            {% elif tile.icon == "people" %}
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+            </svg>
+            {% else %}
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M3 9.5L12 3l9 6.5V20a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9.5z"/><path d="M9 21V12h6v9"/>
+            </svg>
+            {% endif %}
+          </div>
+          <h3>{{ tile.title }}</h3>
+          <p>{{ tile.body }}</p>
+        </div>
+        {% endfor %}
+      </div>
+    </div>
+  </section>
+
+  <section class="who-band">
+    <div class="who-inner">
+      <span class="who-label">{{ thrive.who.label }}</span>
+      <p class="who-text">{{ thrive.who.text | markdownInline | safe }}</p>
+    </div>
+  </section>
+
+  <section class="cta-bar">
+    <div class="cta-bar-inner">
+      <div>
+        <h2>{{ thrive.cta.heading }}</h2>
+        <p>{{ thrive.cta.text }}</p>
+      </div>
+      <div class="cta-bar-buttons">
+        {% for button in thrive.cta.buttons %}
+        <a class="btn-{{ button.style }}" href="{{ button.url }}">{{ button.label }}</a>
+        {% endfor %}
+      </div>
+    </div>
+  </section>
+
+</main>

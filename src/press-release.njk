@@ -1,0 +1,108 @@
+---
+layout: layouts/base.njk
+page_title: "Press Release — The Peace Orchard Receives The King's Award for Voluntary Service"
+description: "The Coventry Peace Orchard has received The King's Award for Voluntary Service, the highest national recognition for volunteer groups. Read the full press release."
+canonical: "https://thepeaceorchard.co.uk/press-release"
+css: "/assets/css/news.css"
+navRoot: true
+eventsHref: "/#events"
+og_type: "article"
+---
+{% block head %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "NewsArticle",
+  "headline": {{ news.hero.title | dump | safe }},
+  "description": {{ news.meta.summary | dump | safe }},
+  "datePublished": {{ news.meta.date_published | dump | safe }},
+  "dateModified": {{ news.meta.date_modified | dump | safe }},
+  "author": { "@type": "Organization", "name": "The Peace Orchard" },
+  "publisher": {
+    "@type": "Organization",
+    "name": "The Peace Orchard",
+    "logo": { "@type": "ImageObject", "url": {{ (site.url + '/apple-touch-icon.png') | dump | safe }} }
+  },
+  "image": [{{ (site.url + news.photo.image) | dump | safe }}],
+  "mainEntityOfPage": {{ canonical | dump | safe }}
+}
+</script>
+{% endblock %}
+<header class="page-hero">
+  <div class="breadcrumb">
+    <a href="/">Home</a>
+    <span>›</span>
+    <a href="/about">About</a>
+    <span>›</span>
+    <strong>{{ news.hero.breadcrumb }}</strong>
+  </div>
+  <span class="page-hero-label">{{ news.hero.label }}</span>
+  <h1>{{ news.hero.title }}</h1>
+  <div class="page-hero-divider"></div>
+  <p class="press-dateline"><span class="dateline-flag">{{ news.hero.dateline_flag }}</span><span class="dateline-dot">·</span><time datetime="{{ news.hero.dateline_datetime }}">{{ news.hero.dateline_text }}</time></p>
+</header>
+
+<main>
+  <section class="press-photo" aria-label="Press release photograph">
+    <figure>
+      <img src="{{ news.photo.image }}" alt="{{ news.photo.alt }}" width="{{ news.photo.width }}" height="{{ news.photo.height }}" fetchpriority="high" decoding="async">
+      <figcaption>{{ news.photo.caption }}</figcaption>
+    </figure>
+  </section>
+
+  <article class="press-body" aria-labelledby="release-heading">
+    <h2 id="release-heading" class="visually-hidden">{{ news.story.accessible_heading }}</h2>
+
+    <div class="press-grid">
+      <div class="press-main">
+        <span class="section-eyebrow">{{ news.story.eyebrow }}</span>
+        <h2>{{ news.story.heading }}</h2>
+        <div class="section-divider-line"></div>
+
+        <p class="lead">{{ news.story.lead }}</p>
+        {% for paragraph in news.story.paragraphs %}
+        <p>{{ paragraph }}</p>
+        {% endfor %}
+
+        <div class="recognition" aria-label="Award and organisation logos">
+          {% for logo in news.recognition %}
+          <div class="logo-card">
+            <img src="{{ logo.image }}" alt="{{ logo.alt }}" width="{{ logo.width }}" height="{{ logo.height }}" loading="lazy" decoding="async">
+            <p>{{ logo.caption }}{% if logo.caption_line2 %}<br>{{ logo.caption_line2 }}{% endif %}</p>
+          </div>
+          {% endfor %}
+        </div>
+      </div>
+
+      <aside class="award-panel" aria-labelledby="award-heading">
+        <span class="card-tag">{{ news.award.tag }}</span>
+        <h2 id="award-heading">{{ news.award.heading }}</h2>
+        <div class="section-divider-line"></div>
+
+        {% for paragraph in news.award.paragraphs %}
+        <p>{{ paragraph }}</p>
+        {% endfor %}
+
+        <blockquote>{{ news.award.quote }}</blockquote>
+      </aside>
+    </div>
+
+    <aside class="press-contact" aria-labelledby="press-contact-heading">
+      <div>
+        <span class="contact-eyebrow">{{ news.contact.eyebrow }}</span>
+        <h2 id="press-contact-heading">{{ news.contact.heading }}</h2>
+        <p class="contact-role">{{ news.contact.role }}</p>
+        <p class="contact-lines">
+          <a href="mailto:{{ news.contact.email }}">{{ news.contact.email }}</a><br>
+          <a href="tel:{{ news.contact.phone_link }}">{{ news.contact.phone_label }}</a>
+        </p>
+      </div>
+      <div class="press-contact-links">
+        <span class="contact-eyebrow">{{ news.contact.links_eyebrow }}</span>
+        {% for link in news.contact.links %}
+        <a href="{{ link.url }}" target="_blank" rel="noopener">{{ link.label }}</a>
+        {% endfor %}
+      </div>
+    </aside>
+  </article>
+</main>
