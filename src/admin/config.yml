@@ -9,8 +9,8 @@ backend:
   repo: dortz2000-hash/peacetest
   branch: main
 
-site_url: https://thepeaceorchard.co.uk
-display_url: https://thepeaceorchard.co.uk
+site_url: https://peacetest-3u14.netlify.app
+display_url: https://peacetest-3u14.netlify.app
 logo_url: /assets/images/peace-orchard-logo.png
 locale: en-GB
 publish_mode: simple
