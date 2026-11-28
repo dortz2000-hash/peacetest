@@ -2,7 +2,7 @@
   "hero": {
     "line1": "A place to remember",
     "line2": "A space to grow",
-    "intro": "The Peace Orchard is where the legacy of 1944 comes alive through quiet reflection, creativity, and learning.",
+    "intro": "The Peace Orchard is where the legacy of 1944 comes alive through quiet reflection, creativity, and learning!",
     "stats": [
       {
         "number": "300+",
@@ -16,14 +16,14 @@
   },
   "testimonials": [
     {
-      "quote": "\"I enjoyed the Thrive event, it calmed my mind and body.\"",
       "image": "/assets/images/summer-orchard.webp",
-      "alt": "Summer orchard in full leaf"
+      "alt": "Summer orchard in full leaf",
+      "quote": "\"I enjoyed the Thrive event, it calmed my mind and body.\""
     },
     {
-      "quote": "\"The Peace Orchard's resources gave our students a way into remembrance that felt real.\"",
       "image": "/assets/images/autumn-orchard.webp",
-      "alt": "Autumn glow in the orchard"
+      "alt": "Autumn glow in the orchard",
+      "quote": "\"The Peace Orchard's resources gave our students a way into remembrance that felt real.\""
     }
   ],
   "events": {
