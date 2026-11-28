@@ -2,6 +2,9 @@
 
 A working demo rebuild of **thepeaceorchard.co.uk** as a static site that non-technical volunteers can edit through [Sveltia CMS](https://sveltiacms.app/).
 
+**Demo site:** <https://peacetest-3u14.netlify.app/>  
+**Editor login:** <https://peacetest-3u14.netlify.app/admin/>
+
 The first two pages — the home page and **/about** — are driven by editable JSON. The rest of the existing site is copied through unchanged so navigation and links keep working during the migration.
 
 ```
