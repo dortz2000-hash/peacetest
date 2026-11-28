@@ -1,0 +1,54 @@
+<nav aria-label="Main navigation" class="social-bar">
+  <div class="nav-left">
+    <a aria-label="Instagram" class="social-link" href="{{ site.instagram }}" rel="noopener" target="_blank">
+      <svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewBox="0 0 24 24">
+        <rect height="20" rx="5" width="20" x="2" y="2"></rect>
+        <circle cx="12" cy="12" r="4.5"></circle>
+        <circle cx="17.5" cy="6.5" fill="currentColor" r="0.6" stroke="none"></circle>
+      </svg>
+    </a>
+    <a aria-label="Facebook" class="social-link" href="{{ site.facebook }}" rel="noopener" target="_blank">
+      <svg fill="currentColor" viewBox="0 0 24 24">
+        <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+      </svg>
+    </a>
+  </div>
+  <ul class="main-nav-links" id="main-nav-links">
+    {% if navRoot %}
+    <li>
+      <a class="main-nav-link" href="/">Home</a>
+    </li>
+    {% endif %}
+    <li>
+      <a aria-expanded="false" aria-haspopup="true" class="main-nav-link has-dropdown" href="/thrive">Get Involved</a>
+      <ul class="main-nav-dropdown-menu" role="menu">
+        <li><a href="/thrive" role="menuitem">Thrive</a></li>
+        <li><a href="/orchard-champions" role="menuitem">Orchard Champions</a></li>
+        <li><a href="/orchard-ambassadors" role="menuitem">Orchard Ambassadors</a></li>
+        <li><a href="/corporate-orchard-partners" role="menuitem">Corporate Orchard Partners</a></li>
+      </ul>
+    </li>
+    <li>
+      <a class="main-nav-link" href="{{ eventsHref }}">What's On</a>
+    </li>
+    <li>
+      <a class="main-nav-link" href="/resources">Resources</a>
+    </li>
+    <li>
+      <a class="main-nav-link" href="/about">About</a>
+    </li>
+    <li>
+      <a class="main-nav-link" href="/press-release">News</a>
+    </li>
+    <li>
+      <a class="main-nav-link" href="/contact">Contact</a>
+    </li>
+  </ul>
+  <button aria-controls="main-nav-links" aria-expanded="false" aria-label="Open menu" class="main-nav-toggle">
+    <svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="2" viewBox="0 0 22 22">
+      <line x1="2" x2="20" y1="5" y2="5"></line>
+      <line x1="2" x2="20" y1="11" y2="11"></line>
+      <line x1="2" x2="20" y1="17" y2="17"></line>
+    </svg>
+  </button>
+</nav>

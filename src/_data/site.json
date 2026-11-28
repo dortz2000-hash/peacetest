@@ -1,0 +1,17 @@
+{
+  "name": "The Peace Orchard",
+  "url": "https://thepeaceorchard.co.uk",
+  "locale": "en_GB",
+  "email": "hello@thepeaceorchard.co.uk",
+  "address_line1": "Coundon Park (Tamworth Road entrance)",
+  "address_line2": "Waste Ln, Coventry",
+  "address_line3": "CV6 2EH",
+  "map_query": "52.441766519801874,-1.5449230159989737",
+  "charity": "Registered Charity 1141789",
+  "initiative": "Normandy Day UK",
+  "initiative_url": "https://www.normandy-day.co.uk",
+  "instagram": "https://www.instagram.com/peaceorchard/",
+  "facebook": "https://www.facebook.com/CovPeaceOrchard/",
+  "form_endpoint": "https://formsubmit.co/hello@thepeaceorchard.co.uk",
+  "thank_you_url": "https://thepeaceorchard.co.uk/thanks"
+}

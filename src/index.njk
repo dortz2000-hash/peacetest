@@ -1,0 +1,186 @@
+---
+layout: layouts/base.njk
+page_title: "The Peace Orchard – Through the Seasons"
+description: "The Peace Orchard, Coundon Hall Park, Coventry – where the legacy of 1944 lives on through reflection, creativity and learning. The UK's only Peace Orchard."
+canonical: "https://thepeaceorchard.co.uk/"
+css: "/assets/css/index.css"
+navRoot: false
+eventsHref: "#events"
+---
+<section class="site-hero">
+  <div>
+    <div style="text-align: center; width: 100%;">
+      <h1 style="display: block; text-align: center; margin: 0 0 0.1em 0;">{{ home.hero.line1 }}</h1>
+      <h1 style="display: block; text-align: center; margin: 0; color: #d4840f;">{{ home.hero.line2 }}</h1>
+    </div>
+    <p class="sub">{{ home.hero.intro }}</p>
+    <div class="hero-stats">
+      {% for stat in home.hero.stats %}
+      <div class="hero-stat">
+        <span class="hero-stat-number">{{ stat.number }}</span>
+        <span class="hero-stat-label">{{ stat.label }}</span>
+      </div>
+      {% if not loop.last %}<div class="hero-stats-divider"></div>{% endif %}
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+{% for testimonial in home.testimonials %}
+<div class="season-block">
+  <div class="parallax-sticky">
+    <img alt="{{ testimonial.alt }}" class="parallax-img" src="{{ testimonial.image }}">
+    <div class="summer-testimonial">
+      <blockquote>{{ testimonial.quote }}</blockquote>
+    </div>
+  </div>
+  {% if loop.first %}
+  <div class="content-strip dark" id="events">
+    <div class="inner">
+      <div class="strip-heading">
+        <p class="eyebrow">{{ home.events.eyebrow }}</p>
+        <h2>{{ home.events.heading }}</h2>
+        <div class="divider"></div>
+        <p>{{ home.events.intro }}</p>
+        <p style="margin-top:0.5rem; font-family:'Jost',sans-serif; font-size:1rem; color:rgba(245,240,232,0.82); font-weight:300;">{{ home.events.note }}</p>
+      </div>
+      <p class="events-sublabel">{{ home.events.upcoming_label }}</p>
+      <div class="card-grid">
+        {% for event in home.events.items %}
+        <div class="card card--event">
+          <p class="card-tag">{{ event.tag }}</p>
+          <p class="card-date">{{ event.date }}</p>
+          <h3>{{ event.title }}</h3>
+          <p>{{ event.description }}</p>
+          <a class="card-cta" href="{{ event.link }}" rel="noopener" target="_blank">{{ event.link_label }}</a>
+        </div>
+        {% endfor %}
+      </div>
+    </div>
+  </div>
+  {% endif %}
+</div>
+{% endfor %}
+
+<section class="gallery-section">
+  <div class="inner">
+    <div class="gallery-heading">
+      <span class="eyebrow">{{ home.gallery.eyebrow }}</span>
+      <h2>{{ home.gallery.heading }}</h2>
+      <div class="divider"></div>
+      <p class="gallery-subtitle">{{ home.gallery.subtitle }}</p>
+    </div>
+    <div class="masonry-grid">
+      {% for image in home.gallery.items %}
+      <div class="masonry-item" tabindex="0">
+        <img alt="{{ image.alt }}" src="{{ image.image }}" style="height:{{ image.height }}px">
+        <div class="masonry-overlay">
+          <p class="masonry-caption">{{ image.caption }}</p>
+        </div>
+      </div>
+      {% endfor %}
+    </div>
+    <div class="cta-buttons">
+      <button class="btn-cta btn-cta--outline" id="btn-find-us">Find us →</button>
+      <button class="btn-cta btn-cta--amber" id="btn-contact">Get in touch →</button>
+    </div>
+  </div>
+</section>
+
+<div aria-label="Image lightbox" aria-modal="true" class="lightbox" id="lightbox" role="dialog">
+  <button aria-label="Close lightbox" class="lightbox-close">✕</button>
+  <button aria-label="Previous image" class="lightbox-nav lightbox-prev" id="lightbox-prev">
+    <svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" viewBox="0 0 24 24">
+      <polyline points="15 18 9 12 15 6"></polyline>
+    </svg>
+  </button>
+  <button aria-label="Next image" class="lightbox-nav lightbox-next" id="lightbox-next">
+    <svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" viewBox="0 0 24 24">
+      <polyline points="9 18 15 12 9 6"></polyline>
+    </svg>
+  </button>
+  <div class="lightbox-content">
+    <img alt="" id="lightbox-img" src="">
+    <p class="lightbox-caption" id="lightbox-caption"></p>
+    <p aria-live="polite" class="lightbox-counter" id="lightbox-counter"></p>
+  </div>
+</div>
+
+{% if home.festival.enabled %}
+<div aria-labelledby="festival-title" aria-modal="true" class="festival-overlay" hidden id="festival-overlay" role="dialog">
+  <div class="festival-card" id="festival-card">
+    <button aria-label="Close announcement" class="festival-close" id="festival-close">✕</button>
+    <div class="festival-poster">
+      <img alt="{{ home.festival.title }} — {{ home.festival.when }}" id="festival-poster-img" src="{{ home.festival.poster }}">
+    </div>
+    <div class="festival-body">
+      <span class="festival-eyebrow">{{ home.festival.eyebrow }}</span>
+      <h2 id="festival-title">{{ home.festival.title }}</h2>
+      <p class="festival-when">{{ home.festival.when }}</p>
+      <p class="festival-where">{{ home.festival.where }}</p>
+      <p class="festival-blurb">{{ home.festival.blurb }}</p>
+      <div class="festival-actions">
+        <a class="festival-btn festival-btn--primary" href="{{ home.festival.link }}" rel="noopener" target="_blank">Find out more →</a>
+        <button class="festival-btn festival-btn--ghost" id="festival-dismiss" type="button">Maybe later</button>
+      </div>
+    </div>
+  </div>
+</div>
+{% endif %}
+
+{% for activity in home.activities %}
+<div aria-labelledby="{{ activity.id }}-title" aria-modal="true" class="activity-modal-viewport" id="{{ activity.id }}" role="dialog">
+  <div class="activity-modal">
+    <button aria-label="Close" class="activity-modal-close">✕</button>
+    <span class="activity-modal-label">{{ activity.eyebrow }}</span>
+    <h2 class="activity-modal-heading" id="{{ activity.id }}-title">{{ activity.title }}</h2>
+    <p class="activity-modal-body">{{ activity.body }}</p>
+    <ul class="activity-modal-details">
+      {% for detail in activity.details %}
+      <li>{{ detail }}</li>
+      {% endfor %}
+    </ul>
+    {% if activity.cta_url %}
+    <a class="activity-modal-cta" href="{{ activity.cta_url }}" rel="noopener" target="_blank">{{ activity.cta_label }}</a>
+    {% else %}
+    <button class="activity-modal-cta" data-open-contact type="button">{{ activity.cta_label }}</button>
+    {% endif %}
+  </div>
+</div>
+{% endfor %}
+
+<div aria-labelledby="map-title" aria-modal="true" class="modal-overlay" id="modal-map" role="dialog">
+  <div class="modal modal--map">
+    <button aria-label="Close" class="modal-close">✕</button>
+    <h2 class="modal-title" id="map-title">Find us</h2>
+    <address class="modal-address">
+      <strong>{{ site.address_line1 }}</strong>
+      {{ site.address_line2 }}<br>
+      {{ site.address_line3 }}
+    </address>
+    <div class="modal-map">
+      <iframe allowfullscreen referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q={{ site.map_query }}&z=16&output=embed" title="Coundon Hall Park, Coventry"></iframe>
+      <a class="map-link" href="https://www.google.com/maps?q={{ site.map_query }}" rel="noopener" target="_blank">Open in Google Maps ↗</a>
+    </div>
+  </div>
+</div>
+
+<section class="subscribe-section">
+  <div class="inner">
+    <span class="subscribe-label">{{ home.subscribe.label }}</span>
+    <h2 class="subscribe-heading">{{ home.subscribe.heading }}</h2>
+    <form action="{{ site.form_endpoint }}" class="subscribe-form" method="POST">
+      <input name="_subject" type="hidden" value="New newsletter signup from thepeaceorchard.co.uk">
+      <input name="_next" type="hidden" value="{{ site.thank_you_url }}">
+      <input name="_captcha" type="hidden" value="false">
+      <input name="_template" type="hidden" value="table">
+      <input aria-hidden="true" autocomplete="off" name="_honey" style="display:none" tabindex="-1" type="text">
+      <input aria-label="Your email address" name="email" placeholder="Your email address" required type="email">
+      <button class="btn-subscribe-standalone" type="submit">{{ home.subscribe.button }}</button>
+    </form>
+  </div>
+</section>
+
+{% block scripts %}
+<script src="/assets/js/index-1.js"></script>
+{% endblock %}

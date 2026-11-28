@@ -1,0 +1,200 @@
+# Sveltia CMS configuration for The Peace Orchard
+# Editors open /admin/ on the deployed site and sign in with GitHub.
+#
+# The GitHub repository and branch below are the test repository.
+# Change repo/branch when this moves to the live account.
+
+backend:
+  name: github
+  repo: dortz2000-hash/peacetest
+  branch: main
+
+site_url: https://thepeaceorchard.co.uk
+display_url: https://thepeaceorchard.co.uk
+logo_url: /assets/images/peace-orchard-logo.png
+locale: en-GB
+publish_mode: simple
+
+media_folder: src/assets/images
+public_folder: /assets/images
+
+collections:
+  - name: home
+    label: Home page
+    icon: home
+    files:
+      - name: home
+        label: Home page
+        file: src/_data/home.json
+        fields:
+          - name: hero
+            label: Hero
+            widget: object
+            fields:
+              - { name: line1, label: First heading line, widget: string, hint: "The white line, e.g. A place to remember." }
+              - { name: line2, label: Second heading line, widget: string, hint: "The gold line, e.g. A space to grow." }
+              - { name: intro, label: Introduction, widget: text }
+              - name: stats
+                label: Statistics
+                widget: list
+                fields:
+                  - { name: number, label: Number or short phrase, widget: string }
+                  - { name: label, label: Caption, widget: string }
+          - name: testimonials
+            label: Seasonal photographs and quotes
+            widget: list
+            hint: "The two full-width photographs between the hero and the gallery. The first also introduces the events section."
+            fields:
+              - { name: image, label: Photograph, widget: image }
+              - { name: alt, label: Photograph description, widget: string, hint: "Describe the image for screen readers." }
+              - { name: quote, label: Quote, widget: text }
+          - name: events
+            label: Events
+            widget: object
+            fields:
+              - { name: eyebrow, label: Small label, widget: string }
+              - { name: heading, label: Heading, widget: string }
+              - { name: intro, label: Introduction, widget: text }
+              - { name: note, label: Extra line, widget: text, required: false }
+              - { name: upcoming_label, label: List heading, widget: string, default: Upcoming events }
+              - name: items
+                label: Events
+                widget: list
+                fields:
+                  - { name: tag, label: Category, widget: string }
+                  - { name: date, label: Date and time, widget: string }
+                  - { name: title, label: Event name, widget: string }
+                  - { name: description, label: Description, widget: text }
+                  - { name: link, label: Booking link, widget: string, hint: "Usually an Eventbrite URL." }
+                  - { name: link_label, label: Button text, widget: string, default: Find out more → }
+          - name: gallery
+            label: Gallery
+            widget: object
+            fields:
+              - { name: eyebrow, label: Small label, widget: string }
+              - { name: heading, label: Heading, widget: string }
+              - { name: subtitle, label: Introduction, widget: text }
+              - name: items
+                label: Photographs
+                widget: list
+                fields:
+                  - { name: image, label: Photograph, widget: image }
+                  - { name: alt, label: Photograph description, widget: string, hint: "Describe the image for screen readers." }
+                  - { name: caption, label: Caption, widget: string }
+                  - { name: height, label: Display height (pixels), widget: number, value_type: int, min: 160, max: 600, default: 300 }
+          - name: festival
+            label: Festival announcement
+            widget: object
+            hint: "The pop-up shown once per visit. Switch it off after the event."
+            fields:
+              - { name: enabled, label: Show the announcement, widget: boolean, default: true }
+              - { name: eyebrow, label: Small label, widget: string }
+              - { name: title, label: Festival name, widget: string }
+              - { name: when, label: Date and time, widget: string }
+              - { name: where, label: Location, widget: string }
+              - { name: blurb, label: Description, widget: text }
+              - { name: link, label: Booking link, widget: string }
+              - { name: poster, label: Poster image, widget: image }
+          - name: activities
+            label: Activity pop-ups
+            widget: list
+            hint: "The four programme windows: Thrive, Orchard Champions, Ambassadors and Corporate Partners."
+            fields:
+              - { name: id, label: Internal anchor, widget: string, hint: "Leave this unchanged unless a developer asks you to change it." }
+              - { name: eyebrow, label: Small label, widget: string }
+              - { name: title, label: Title, widget: string }
+              - { name: body, label: Description, widget: text }
+              - name: details
+                label: Detail lines
+                widget: list
+                field: { name: detail, label: Detail line, widget: string }
+              - { name: cta_label, label: Button text, widget: string }
+              - { name: cta_url, label: Button link, widget: string, required: false, hint: "Leave empty to open the contact form instead." }
+          - name: subscribe
+            label: Newsletter box
+            widget: object
+            fields:
+              - { name: label, label: Small label, widget: string }
+              - { name: heading, label: Heading, widget: string }
+              - { name: button, label: Button text, widget: string }
+
+  - name: about
+    label: About page
+    icon: info
+    files:
+      - name: about
+        label: About page
+        file: src/_data/about.json
+        fields:
+          - name: hero
+            label: Page heading
+            widget: object
+            fields:
+              - { name: breadcrumb, label: Breadcrumb, widget: string }
+              - { name: label, label: Small label, widget: string }
+              - { name: title, label: Heading, widget: string }
+          - name: who
+            label: Who we are
+            widget: object
+            fields:
+              - { name: eyebrow, label: Small label, widget: string }
+              - { name: heading, label: Heading, widget: string }
+              - name: paragraphs
+                label: Introduction paragraphs
+                widget: list
+                field: { name: paragraph, label: Paragraph, widget: text }
+          - name: trustees
+            label: Trustees
+            widget: list
+            hint: "The first three appear in a row, the rest in the next row."
+            fields:
+              - { name: initials, label: Initials, widget: string, hint: "Two letters shown in the circle." }
+              - { name: name, label: Name, widget: string }
+              - { name: bio, label: Biography, widget: text }
+          - name: story
+            label: Our story introduction
+            widget: object
+            fields:
+              - { name: eyebrow, label: Small label, widget: string }
+              - { name: heading, label: Heading, widget: string }
+              - { name: intro, label: Introduction, widget: text }
+          - name: timeline
+            label: Timeline
+            widget: list
+            hint: "Entries alternate left and right automatically. Clear a note to remove the placeholder label."
+            fields:
+              - { name: year, label: Year, widget: string }
+              - { name: title, label: Milestone title, widget: string }
+              - { name: body, label: Description, widget: text }
+              - { name: note, label: Placeholder note, widget: string, required: false }
+          - { name: end_label, label: Timeline end label, widget: string }
+          - name: cta
+            label: Closing call to action
+            widget: object
+            fields:
+              - { name: text, label: Text, widget: text }
+              - { name: label, label: Button text, widget: string }
+
+  - name: settings
+    label: Site settings
+    icon: settings
+    files:
+      - name: site
+        label: Site settings
+        file: src/_data/site.json
+        fields:
+          - { name: name, label: Site name, widget: string }
+          - { name: email, label: Public email address, widget: string }
+          - { name: address_line1, label: Address line 1, widget: string }
+          - { name: address_line2, label: Address line 2, widget: string }
+          - { name: address_line3, label: Address line 3, widget: string }
+          - { name: charity, label: Charity registration, widget: string }
+          - { name: initiative, label: Parent organisation, widget: string }
+          - { name: initiative_url, label: Parent organisation website, widget: string }
+          - { name: instagram, label: Instagram URL, widget: string }
+          - { name: facebook, label: Facebook URL, widget: string }
+          - { name: url, label: Production website URL, widget: string, required: false }
+          - { name: locale, label: Language and region, widget: string, required: false }
+          - { name: map_query, label: Google Maps coordinates, widget: string, required: false }
+          - { name: form_endpoint, label: Contact form endpoint, widget: string, required: false, hint: "Advanced: the formsubmit.co address. Leave unchanged unless the mailbox changes." }
+          - { name: thank_you_url, label: Thank-you page URL, widget: string, required: false, hint: "Advanced: where the contact form goes after sending." }

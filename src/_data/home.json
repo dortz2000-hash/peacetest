@@ -1,0 +1,184 @@
+{
+  "hero": {
+    "line1": "A place to remember",
+    "line2": "A space to grow",
+    "intro": "The Peace Orchard is where the legacy of 1944 comes alive through quiet reflection, creativity, and learning.",
+    "stats": [
+      {
+        "number": "300+",
+        "label": "Trees planted"
+      },
+      {
+        "number": "UK's only",
+        "label": "Peace orchard"
+      }
+    ]
+  },
+  "testimonials": [
+    {
+      "quote": "\"I enjoyed the Thrive event, it calmed my mind and body.\"",
+      "image": "/assets/images/summer-orchard.webp",
+      "alt": "Summer orchard in full leaf"
+    },
+    {
+      "quote": "\"The Peace Orchard's resources gave our students a way into remembrance that felt real.\"",
+      "image": "/assets/images/autumn-orchard.webp",
+      "alt": "Autumn glow in the orchard"
+    }
+  ],
+  "events": {
+    "eyebrow": "What's on",
+    "heading": "Events & Workshops",
+    "intro": "From community planting days to creative arts workshops, we host events that bring people together around the orchard throughout the year.",
+    "note": "See everything that's happening at The Peace Orchard and beyond.",
+    "upcoming_label": "Upcoming events",
+    "items": [
+      {
+        "tag": "Community",
+        "date": "Saturday 22 August 2026 · 1–5pm",
+        "title": "At The Orchard Festival — Creatures & Critters",
+        "description": "Join us for a free afternoon of nature, creativity, music and wellbeing at The Peace Orchard. Activities for children and adults include bug hunting, willow creatures, nature crafts, storytelling, live music and an Orchard procession.",
+        "link": "https://www.eventbrite.co.uk/e/at-the-orchard-festival-tickets-1989918833799",
+        "link_label": "Find out more →"
+      },
+      {
+        "tag": "Wellbeing",
+        "date": "Recurring Tuesdays · 10:30 – 11:00",
+        "title": "Thrive at the Peace Orchard",
+        "description": "Free, pay-what-you-can sessions combining nature, creativity, and community at Coundon Hall Park.",
+        "link": "https://www.eventbrite.co.uk/e/thrive-at-the-peace-orchard-tickets-1975245628848",
+        "link_label": "Find out more →"
+      },
+      {
+        "tag": "Community",
+        "date": "See Eventbrite for dates",
+        "title": "Ambassador Days",
+        "description": "Join local residents to help maintain and grow the orchard — no experience needed, all welcome.",
+        "link": "https://www.eventbrite.co.uk/o/coventry-peace-orchard-59979184743",
+        "link_label": "Find out more →"
+      }
+    ]
+  },
+  "gallery": {
+    "eyebrow": "Life at the orchard",
+    "heading": "A place through every season",
+    "subtitle": "Photographs from Coundon Hall Park, captured by ambassadors, visitors and friends of The Peace Orchard.",
+    "items": [
+      {
+        "image": "/assets/images/Community.jpeg",
+        "alt": "Orchard Ambassadors gathering at The Peace Orchard",
+        "caption": "Orchard Ambassadors gathering at The Peace Orchard",
+        "height": 300
+      },
+      {
+        "image": "/assets/images/Craft.jpeg",
+        "alt": "Creative workshop session at The Peace Orchard",
+        "caption": "Creative workshop session at The Peace Orchard",
+        "height": 340
+      },
+      {
+        "image": "/assets/images/Tree.jpeg",
+        "alt": "Young orchard trees at Coundon Hall Park in spring",
+        "caption": "Young orchard trees at Coundon Hall Park in spring",
+        "height": 380
+      },
+      {
+        "image": "/assets/images/Woodland.jpeg",
+        "alt": "Bluebell woodland path at Coundon Hall Park",
+        "caption": "Bluebell woodland path at Coundon Hall Park",
+        "height": 250
+      },
+      {
+        "image": "/assets/images/Apples.jpeg",
+        "alt": "Red apples growing on a young tree at The Peace Orchard",
+        "caption": "Red apples growing on a young tree at The Peace Orchard",
+        "height": 220
+      },
+      {
+        "image": "/assets/images/Thistle.jpeg",
+        "alt": "Wildflowers in the summer meadow",
+        "caption": "Wildflowers in the summer meadow",
+        "height": 280
+      },
+      {
+        "image": "/assets/images/Cider.jpeg",
+        "alt": "Community members at The Peace Orchard",
+        "caption": "Community members at The Peace Orchard",
+        "height": 260
+      }
+    ]
+  },
+  "festival": {
+    "enabled": true,
+    "eyebrow": "Free family festival",
+    "title": "At The Orchard — Creatures & Critters",
+    "when": "Saturday 22 August 2026 · 1–5pm",
+    "where": "The Peace Orchard, Coundon Hall Park, Coventry",
+    "blurb": "A magical afternoon of nature, creativity, music and community. Land art trail, giant puppets and procession, bug mansion, storytelling, yarn bombing, live music, willow weaving and lots more. Bring a picnic — everyone welcome.",
+    "link": "https://www.eventbrite.co.uk/e/at-the-orchard-festival-tickets-1989918833799",
+    "poster": "/assets/images/festival-poster.jpg"
+  },
+  "activities": [
+    {
+      "id": "modal-thrive",
+      "eyebrow": "Wellbeing Programme",
+      "title": "Thrive at The Peace Orchard",
+      "body": "Thrive is our free, pay-what-you-can wellbeing programme running every Tuesday at Coundon Hall Park. Sessions combine gentle outdoor activity, creative workshops, and the simple act of being in nature together.",
+      "details": [
+        "📅 Every Tuesday, 10:30–11:00am",
+        "📍 Coundon Hall Park, Coventry CV6 2JH",
+        "💷 Free / pay what you can",
+        "👋 No experience needed — all welcome"
+      ],
+      "cta_label": "Book a Place →",
+      "cta_url": "https://www.eventbrite.co.uk/e/thrive-at-the-peace-orchard-tickets-1975245628848"
+    },
+    {
+      "id": "modal-orchard-champions",
+      "eyebrow": "Schools Programme",
+      "title": "Orchard Champions",
+      "body": "Orchard Champions works with primary and secondary schools across Coventry to bring peace education, environmental responsibility, and hands-on creativity into the curriculum. We visit schools and welcome school groups to the orchard throughout the year.",
+      "details": [
+        "🏫 Available to all Coventry schools",
+        "🌱 Curriculum-linked activities for KS2 and KS3",
+        "📋 Includes the Orchard Champions Activity Pack",
+        "📧 To book: contact@normandy-day.co.uk"
+      ],
+      "cta_label": "Get in Touch →",
+      "cta_url": ""
+    },
+    {
+      "id": "modal-ambassadors",
+      "eyebrow": "Community Ambassadors",
+      "title": "Orchard Ambassadors",
+      "body": "Our ambassador community is at the heart of the orchard. Local residents come together to plant, maintain, and grow the orchard — supporting events, caring for the trees, and building connections with their neighbours.",
+      "details": [
+        "📅 Regular ambassador days throughout the year",
+        "🌳 Tasks include planting, pruning, and path maintenance",
+        "👐 No experience needed — tools and guidance provided",
+        "📍 Coundon Hall Park, Coventry CV6 2JH"
+      ],
+      "cta_label": "See Ambassador Dates →",
+      "cta_url": "https://www.eventbrite.co.uk/o/coventry-peace-orchard-59979184743"
+    },
+    {
+      "id": "modal-corporate",
+      "eyebrow": "Business Engagement",
+      "title": "Corporate Orchard Partners",
+      "body": "The Peace Orchard offers a meaningful CSR partnership for Coventry businesses and organisations. From team volunteering days to sponsorship and skills sharing, working with the orchard connects your team with community, nature, and purpose.",
+      "details": [
+        "🤝 Team volunteering days available year-round",
+        "💼 Sponsorship and naming opportunities",
+        "🎓 Skills sharing and mentoring welcome",
+        "📧 To discuss a partnership: contact@normandy-day.co.uk"
+      ],
+      "cta_label": "Discuss a Partnership →",
+      "cta_url": ""
+    }
+  ],
+  "subscribe": {
+    "label": "Stay connected",
+    "heading": "Orchard news and events, straight to your inbox",
+    "button": "Subscribe"
+  }
+}

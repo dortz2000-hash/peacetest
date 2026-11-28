@@ -1,0 +1,109 @@
+---
+layout: layouts/base.njk
+page_title: "About – The Peace Orchard"
+description: "Meet the people behind The Peace Orchard – the trustees stewarding a Coventry space rooted in peace, connection and care, and the story of how it grew."
+canonical: "https://thepeaceorchard.co.uk/about"
+css: "/assets/css/about.css"
+navRoot: true
+eventsHref: "/#events"
+---
+<section class="page-hero">
+  <div class="breadcrumb">
+    <a href="/">Home</a>
+    <span>›</span>
+    <strong>{{ about.hero.breadcrumb }}</strong>
+  </div>
+  <span class="page-hero-label">{{ about.hero.label }}</span>
+  <h1>{{ about.hero.title }}</h1>
+  <div class="page-hero-divider"></div>
+</section>
+
+<nav aria-label="Page sections" class="anchor-nav">
+  <div class="anchor-nav-inner">
+    <a class="anchor-nav-link" href="#who-we-are">Who We Are</a>
+    <a class="anchor-nav-link" href="#our-story">Our Story</a>
+  </div>
+</nav>
+
+<main>
+  <section class="about-section" id="who-we-are" style="text-align: center;">
+    <span class="section-eyebrow">{{ about.who.eyebrow }}</span>
+    <h2>{{ about.who.heading }}</h2>
+    <div class="section-divider-line" style="margin-left: auto; margin-right: auto;"></div>
+    <div class="trustee-intro">
+      {% for paragraph in about.who.paragraphs %}
+      <p>{{ paragraph }}</p>
+      {% endfor %}
+    </div>
+    <div class="trustee-grid">
+      {% for row in about.trustees | batch(3) %}
+      {% set rowNumber = loop.index %}
+      <div class="trustee-row">
+        {% for trustee in row %}
+        <div class="trustee-card" data-row="{{ rowNumber }}">
+          <div class="trustee-avatar">{{ trustee.initials }}</div>
+          <h3>{{ trustee.name }}</h3>
+          <div class="trustee-bio">
+            <p>{{ trustee.bio }}</p>
+          </div>
+          <button aria-expanded="false" class="trustee-toggle">
+            <span class="toggle-label">Read more</span>
+            <span class="toggle-icon">+</span>
+          </button>
+        </div>
+        {% endfor %}
+      </div>
+      {% endfor %}
+    </div>
+  </section>
+
+  <hr class="section-rule">
+
+  <section class="tl-section" id="our-story">
+    <div class="tl-intro">
+      <span class="section-eyebrow">{{ about.story.eyebrow }}</span>
+      <h2>{{ about.story.heading }}</h2>
+      <p>{{ about.story.intro }}</p>
+    </div>
+    <div class="timeline">
+      {% for entry in about.timeline %}
+      {% set isLeft = loop.index0 % 2 == 0 %}
+      <div class="tl-entry tl-entry--{{ 'left' if isLeft else 'right' }}">
+        {% if isLeft %}
+        <div class="tl-card">
+          <span class="tl-year">{{ entry.year }}</span>
+          <h2 class="tl-heading">{{ entry.title }}</h2>
+          <p class="tl-body">{{ entry.body }}</p>
+          {% if entry.note %}<span class="tl-placeholder">{{ entry.note }}</span>{% endif %}
+        </div>
+        <div class="tl-node"><div class="tl-dot"></div></div>
+        <div class="tl-space"></div>
+        {% else %}
+        <div class="tl-space"></div>
+        <div class="tl-node"><div class="tl-dot"></div></div>
+        <div class="tl-card">
+          <span class="tl-year">{{ entry.year }}</span>
+          <h2 class="tl-heading">{{ entry.title }}</h2>
+          <p class="tl-body">{{ entry.body }}</p>
+          {% if entry.note %}<span class="tl-placeholder">{{ entry.note }}</span>{% endif %}
+        </div>
+        {% endif %}
+      </div>
+      {% endfor %}
+      <div class="tl-end" id="tl-end" style="position:relative; z-index:1; left:50%; transform:translateX(-50%); width:fit-content;">
+        <div class="tl-end-dot"></div>
+        <span class="tl-end-label">{{ about.end_label }}</span>
+      </div>
+    </div>
+    <div class="tl-cta" id="tl-cta">
+      <p>{{ about.cta.text }}</p>
+      <button class="btn-cta" id="btn-get-involved">{{ about.cta.label }}</button>
+    </div>
+  </section>
+</main>
+
+{% block scripts %}
+<script src="/assets/js/about-1.js"></script>
+<script src="/assets/js/about-2.js"></script>
+<script src="/assets/js/about-3.js"></script>
+{% endblock %}

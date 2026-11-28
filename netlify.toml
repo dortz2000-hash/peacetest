@@ -1,0 +1,121 @@
+# The Peace Orchard — Eleventy + Sveltia CMS
+[build]
+  command = "npm run build"
+  publish = "_site"
+
+[build.environment]
+  NODE_VERSION = "22"
+
+# Clean URLs for the pages copied over from the original static site.
+# The two CMS-driven pages (home and about) already build to folder indexes.
+[[redirects]]
+  from = "/thrive"
+  to = "/thrive.html"
+  status = 200
+
+[[redirects]]
+  from = "/resources"
+  to = "/resources.html"
+  status = 200
+
+[[redirects]]
+  from = "/resources/curriculum"
+  to = "/resources/curriculum.html"
+  status = 200
+
+[[redirects]]
+  from = "/orchard-champions"
+  to = "/orchard-champions.html"
+  status = 200
+
+[[redirects]]
+  from = "/orchard-ambassadors"
+  to = "/orchard-ambassadors.html"
+  status = 200
+
+[[redirects]]
+  from = "/corporate-programmes"
+  to = "/corporate-programmes.html"
+  status = 200
+
+[[redirects]]
+  from = "/corporate-orchard-partners"
+  to = "/corporate-orchard-partners.html"
+  status = 200
+
+[[redirects]]
+  from = "/commission-us"
+  to = "/commission-us.html"
+  status = 200
+
+[[redirects]]
+  from = "/press-release"
+  to = "/press-release.html"
+  status = 200
+
+[[redirects]]
+  from = "/news"
+  to = "/press-release.html"
+  status = 200
+
+[[redirects]]
+  from = "/privacy"
+  to = "/privacy.html"
+  status = 200
+
+[[redirects]]
+  from = "/cookies"
+  to = "/cookies.html"
+  status = 200
+
+[[redirects]]
+  from = "/contact"
+  to = "/contact.html"
+  status = 200
+
+[[redirects]]
+  from = "/thanks"
+  to = "/thanks.html"
+  status = 200
+
+# Recovery shims from the 2026 incident: these resource detail pages were
+# already missing from the surviving Netlify deploy.
+[[redirects]]
+  from = "/resources/conflict-resolution"
+  to = "/resources"
+  status = 302
+
+[[redirects]]
+  from = "/resources/coventry-city-of-peace"
+  to = "/resources"
+  status = 302
+
+[[redirects]]
+  from = "/resources/developing-inner-peace"
+  to = "/resources"
+  status = 302
+
+[[redirects]]
+  from = "/resources/films-by-school-students"
+  to = "/resources"
+  status = 302
+
+[[redirects]]
+  from = "/resources/peace-in-the-curriculum"
+  to = "/resources"
+  status = 302
+
+[[redirects]]
+  from = "/resources/peace-museums"
+  to = "/resources"
+  status = 302
+
+[[redirects]]
+  from = "/resources/remember-and-commemorate"
+  to = "/resources"
+  status = 302
+
+[[headers]]
+  for = "/assets/images/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
